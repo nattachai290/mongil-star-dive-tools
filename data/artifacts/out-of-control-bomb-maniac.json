@@ -1,0 +1,173 @@
+{
+  "id": "out-of-control-bomb-maniac",
+  "name": {
+    "th": "จอมระเบิดคลั่ง",
+    "en": "Out-of-Control Bomb Maniac"
+  },
+  "stars": 5,
+  "role": "assassin",
+  "level": 60,
+  "stats": [
+    {
+      "stat": "atk",
+      "value": 883,
+      "unit": "flat"
+    },
+    {
+      "stat": "atk",
+      "value": 27,
+      "unit": "percent"
+    }
+  ],
+  "fusion": [
+    {
+      "artifactLevel": 1,
+      "level": 1,
+      "name": {
+        "th": "สุนทรียะชั่วพริบตา I",
+        "en": "Aesthetics of a Moment I"
+      },
+      "desc": {
+        "th": "เมื่อตัวละคร [สเลเยอร์] ติดตั้ง จะได้รับเอฟเฟกต์ดังต่อไปนี้ / เมื่อโจมตีศัตรูที่ติดเอฟเฟกต์อ่อนแอต่อไฟ จะได้รับเอฟเฟกต์บทสรรเสริญระเบิด / บทสรรเสริญระเบิด: เพิ่มดาเมจธาตุไฟ 1.8% และเพิ่มดาเมจสกิลพิเศษ 6% (ทับซ้อนสูงสุด 10, เวลาแสดงผล 15 วินาที, เมื่อทับซ้อน เวลาแสดงผลจะถูกรีเฟรช) / เมื่อใช้สกิลพิเศษ จะเพิ่มดาเมจสกิลสนับสนุน 40% (เวลาแสดงผล 15 วินาที) / รวมขั้น 3 : ได้รับเอฟเฟกต์เพิ่มอัตราคริติคอล 0.06% ต่อสเลเยอร์ 10 หน่วย (สูงสุด 15%) / รวมขั้น 5 : ได้รับเอฟเฟกต์เพิ่มพลังโจมตี 0.06% ต่อสเลเยอร์ 10 หน่วย (สูงสุด 15%)",
+        "en": "When equipped by an [Assassin] character, grants the following effect. / Attacking an enemy with Fire Affliction grants An Ode to Explosions. / An Ode to Explosions: Increases Fire DMG by 1.8% and Special Skill DMG by 6%. (Max Stacks: 10, Duration: 15s, New stacks reset the duration) / Using a Special Skill increases Support Skill DMG by 40%. (Duration: 15s) / Fusion Level 3: Gains 0.06% Crit Rate Boost for every 10 points of Assassin proficiency. (Max: 15%) / Fusion Level 5: Gains 0.06% ATK Boost for every 10 points of Assassin proficiency. (Max: 15%)"
+      },
+      "effects": [
+        {
+          "kind": "buff",
+          "target": "self",
+          "trigger": "onHit",
+          "stat": "dmgDealt",
+          "damageType": "fire",
+          "value": 1.8,
+          "unit": "percent",
+          "durationSec": 15,
+          "maxStacks": 10,
+          "condition": {
+            "triggerEnemyAffliction": "fire",
+            "note": {
+              "th": "เมื่อโจมตีศัตรูที่ติดเอฟเฟกต์อ่อนแอต่อไฟ · บทสรรเสริญระเบิด · ทับซ้อนสูงสุด 10 ชั้น เวลาแสดงผลรีเฟรชเมื่อทับซ้อน (เก็บค่าต่อ 1 ชั้น)",
+              "en": "Attacking an enemy with Fire Affliction · An Ode to Explosions · Max Stacks 10, new stacks reset the duration (value per stack)"
+            }
+          }
+        },
+        {
+          "kind": "buff",
+          "target": "self",
+          "trigger": "onHit",
+          "stat": "dmgDealt",
+          "scopes": [
+            "specialSkill"
+          ],
+          "value": 6,
+          "unit": "percent",
+          "durationSec": 15,
+          "maxStacks": 10,
+          "condition": {
+            "triggerEnemyAffliction": "fire",
+            "note": {
+              "th": "เมื่อโจมตีศัตรูที่ติดเอฟเฟกต์อ่อนแอต่อไฟ · บทสรรเสริญระเบิด · ทับซ้อนสูงสุด 10 ชั้น เวลาแสดงผลรีเฟรชเมื่อทับซ้อน (เก็บค่าต่อ 1 ชั้น)",
+              "en": "Attacking an enemy with Fire Affliction · An Ode to Explosions · Max Stacks 10, new stacks reset the duration (value per stack)"
+            }
+          }
+        },
+        {
+          "kind": "buff",
+          "target": "self",
+          "trigger": "onSpecialSkill",
+          "stat": "supportDmg",
+          "value": 40,
+          "unit": "percent",
+          "durationSec": 15,
+          "condition": {
+            "note": {
+              "th": "เมื่อใช้สกิลพิเศษ",
+              "en": "Using a Special Skill"
+            },
+            "selfMet": true
+          }
+        }
+      ]
+    },
+    {
+      "artifactLevel": 60,
+      "level": 5,
+      "name": {
+        "th": "สุนทรียะชั่วพริบตา V",
+        "en": "Aesthetics of a Moment V"
+      },
+      "desc": {
+        "th": "เมื่อตัวละคร [สเลเยอร์] ติดตั้ง จะได้รับเอฟเฟกต์ดังต่อไปนี้ / เมื่อโจมตีศัตรูที่ติดเอฟเฟกต์อ่อนแอต่อไฟ จะได้รับเอฟเฟกต์บทสรรเสริญระเบิด / บทสรรเสริญระเบิด: เพิ่มดาเมจธาตุไฟ 3.6% และเพิ่มดาเมจสกิลพิเศษ 12% (ทับซ้อนสูงสุด 10, เวลาแสดงผล 15 วินาที, เมื่อทับซ้อน เวลาแสดงผลจะถูกรีเฟรช) / เมื่อใช้สกิลพิเศษ จะเพิ่มดาเมจสกิลสนับสนุน 80% (เวลาแสดงผล 15 วินาที) / รวมขั้น 3 : ได้รับเอฟเฟกต์เพิ่มอัตราคริติคอล 0.06% ต่อสเลเยอร์ 10 หน่วย (สูงสุด 15%) / รวมขั้น 5 : ได้รับเอฟเฟกต์เพิ่มพลังโจมตี 0.06% ต่อสเลเยอร์ 10 หน่วย (สูงสุด 15%)",
+        "en": "When equipped by an [Assassin] character, grants the following effect. / Attacking an enemy with Fire Affliction grants An Ode to Explosions. / An Ode to Explosions: Increases Fire DMG by 3.6% and Special Skill DMG by 12%. (Max Stacks: 10, Duration: 15s, New stacks reset the duration) / Using a Special Skill increases Support Skill DMG by 80%. (Duration: 15s) / Fusion Level 3: Gains 0.06% Crit Rate Boost for every 10 points of Assassin proficiency. (Max: 15%) / Fusion Level 5: Gains 0.06% ATK Boost for every 10 points of Assassin proficiency. (Max: 15%)"
+      },
+      "effects": [
+        {
+          "kind": "buff",
+          "target": "self",
+          "trigger": "onHit",
+          "stat": "dmgDealt",
+          "damageType": "fire",
+          "value": 3.6,
+          "unit": "percent",
+          "durationSec": 15,
+          "maxStacks": 10,
+          "condition": {
+            "triggerEnemyAffliction": "fire",
+            "note": {
+              "th": "เมื่อโจมตีศัตรูที่ติดเอฟเฟกต์อ่อนแอต่อไฟ · บทสรรเสริญระเบิด · ทับซ้อนสูงสุด 10 ชั้น เวลาแสดงผลรีเฟรชเมื่อทับซ้อน (เก็บค่าต่อ 1 ชั้น)",
+              "en": "Attacking an enemy with Fire Affliction · An Ode to Explosions · Max Stacks 10, new stacks reset the duration (value per stack)"
+            }
+          }
+        },
+        {
+          "kind": "buff",
+          "target": "self",
+          "trigger": "onHit",
+          "stat": "dmgDealt",
+          "scopes": [
+            "specialSkill"
+          ],
+          "value": 12,
+          "unit": "percent",
+          "durationSec": 15,
+          "maxStacks": 10,
+          "condition": {
+            "triggerEnemyAffliction": "fire",
+            "note": {
+              "th": "เมื่อโจมตีศัตรูที่ติดเอฟเฟกต์อ่อนแอต่อไฟ · บทสรรเสริญระเบิด · ทับซ้อนสูงสุด 10 ชั้น เวลาแสดงผลรีเฟรชเมื่อทับซ้อน (เก็บค่าต่อ 1 ชั้น)",
+              "en": "Attacking an enemy with Fire Affliction · An Ode to Explosions · Max Stacks 10, new stacks reset the duration (value per stack)"
+            }
+          }
+        },
+        {
+          "kind": "buff",
+          "target": "self",
+          "trigger": "onSpecialSkill",
+          "stat": "supportDmg",
+          "value": 80,
+          "unit": "percent",
+          "durationSec": 15,
+          "condition": {
+            "note": {
+              "th": "เมื่อใช้สกิลพิเศษ",
+              "en": "Using a Special Skill"
+            },
+            "selfMet": true
+          }
+        }
+      ]
+    }
+  ],
+  "source": {
+    "verifiedAt": "2026-11-29",
+    "gameVersion": "unknown",
+    "by": "in-game",
+    "readIn": [
+      "th",
+      "en"
+    ],
+    "note": "**อาร์ติแฟกต์ใหม่** อ่านจากจอ **พรีวิวอาร์ติแฟกต์ ภาษาไทย** 2026-11-29 สามจอ: การ์ด Lv.01 (0/123) กล่อง รวมขั้น 1 · การ์ด Lv.60 กล่อง รวมขั้น 5 · Lv.60 เลื่อนลงเห็นค่าสเตตัส | สเลเยอร์ (= Assassin) · **5 ดาวจากเพชร 5 เม็ดบนการ์ดสีส้ม** (ผู้เล่นยังไม่ได้บอกตรงๆ นับจากเพชรบนการ์ด) | ค่าสเตตัส Lv.60: ATK 883 · ATK 27% | เก็บ Fusion 1 (จอ Lv.01) กับ Fusion 5 (จอ Lv.60) ตามกติกา 5 ดาว | คำพูดตัวเอียงใต้ค่าสเตตัสเป็นคำบรรยาย ไม่เก็บ (\"เมียร์ดรินรู้เสมอว่าวิธีไหนรวดเร็ว…\" – อิซาเบลล่า) | id เดิมเป็นถอดเสียงไทย chom-rabert-khlang — เปลี่ยนเป็น out-of-control-bomb-maniac ตอนเห็นชื่ออังกฤษ (2026-11-29) | ไอคอนตัดจากจอ Lv.60 ภาษาอังกฤษ (x1714–1848, y133–267 จากจอ 1920x1080) ขยาย/ย่อเป็น 128x128 | **effect:** บทสรรเสริญระเบิด เพิ่มดาเมจธาตุไฟ + ดาเมจสกิลพิเศษ ต่อ 1 ชั้น (ทับซ้อนสูงสุด 10 ตัวคำนวณนับชั้นเดียว แบบเดียวกับ monstrous-longing) เงื่อนไข \"โจมตีศัตรูที่ติดเอฟเฟกต์อ่อนแอต่อไฟ\" เก็บเป็น triggerEnemyAffliction: fire (ตัวคำนวณยังไม่เช็ก นับให้เสมอ) · เมื่อใช้สกิลพิเศษ เพิ่มดาเมจสกิลสนับสนุน 40% / 80% (supportDmg) | รวมขั้น 3 (อัตราคริติคอล) / 5 (พลังโจมตี) 0.06% ต่อสเลเยอร์ 10 หน่วย สูงสุด 15% เก็บเป็นข้อความ เหมือนอาร์ติแฟกต์ตัวอื่น | **2026-11-29 จออังกฤษ (Artifact Preview)** สามจอ: Lv.01 รวมขั้น 1 · Lv.60 รวมขั้น 5 · Lv.60 เลื่อนลงเห็น Fusion Level 3/5 กับค่าสเตตัส — ชื่อ Out-of-Control Bomb Maniac · Aesthetics of a Moment I / V · ตัวเลขทุกค่าตรงจอไทย (ATK 883 / 27% · ไฟ 1.8%/3.6% · สกิลพิเศษ 6%/12% · สนับสนุน 40%/80%) · จำนวนท่อนไทยกับอังกฤษเท่ากัน (6) · ชื่อเอฟเฟกต์ \"An Ode to Explosions\" = บทสรรเสริญระเบิด · คำพูดตัวเอียงใต้ค่าสเตตัส \"Miadrin always knows the fastest, easiest way…\" – Isabella เป็นคำบรรยาย ไม่เก็บ"
+  },
+  "images": {
+    "icon": "out-of-control-bomb-maniac-icon.webp"
+  }
+}
