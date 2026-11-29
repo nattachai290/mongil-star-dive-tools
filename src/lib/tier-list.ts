@@ -46,15 +46,18 @@ const groupOf = (c: Character): TierGroup => (c.role === "supporter" ? "support"
 
 /**
  * ตัวที่ยังคิดคะแนนไม่ได้ไม่เข้าอันดับ: สกิลไม่ครบสี่ช่องของรอบ (ตีปกติ สับเปลี่ยน พิเศษ อัลติเมต)
- * หรือสายดาเมจที่ตัวคำนวณได้ดาเมจเดี่ยว 0 (เช่น ตัวที่มีแต่ชื่อแถวภาษาไทย — ตัวคำนวณเลือกแถวดาเมจจากชื่ออังกฤษ)
- * คะแนน 0 จะไปอยู่ tier 7 และลากเปอร์เซ็นไทล์ของทุกตัวเพี้ยนตามไปด้วย (M.A.D. 2026-11-29 เจอทั้งสองแบบ)
+ * หรือสายดาเมจที่ตัวคำนวณหาแถวดาเมจได้ไม่ครบสี่ท่า (ตัวคำนวณเลือกแถวจากชื่อแถวภาษาอังกฤษ
+ * ตัวที่มีแต่ชื่อไทยหรือเห็นจอมาแค่บางท่อนจึงได้คะแนนต่ำกว่าจริงหรือ 0)
+ * คะแนนต่ำเทียมจะไปอยู่ tier ท้ายและลากเปอร์เซ็นไทล์ของทุกตัวเพี้ยนตามไปด้วย (M.A.D. 2026-11-29 เจอทั้งสองแบบ)
  * ครบเมื่อไหร่ค่อยเข้าเอง
  */
 const FOUR_SKILLS = ["basic", "switch", "special", "ultimate"] as const;
 let rankedCache: Character[] | undefined;
 export function rankedCharacters(): Character[] {
   rankedCache ??= CHARACTERS.filter(
-    (c) => FOUR_SKILLS.every((k) => c.skills?.[k]) && (groupOf(c) === "support" || teamDamage(loadout([[c.id, 0]])).total > 0),
+    (c) =>
+      FOUR_SKILLS.every((k) => c.skills?.[k]) &&
+      (groupOf(c) === "support" || teamDamage(loadout([[c.id, 0]])).members[0].skills.length === FOUR_SKILLS.length),
   );
   return rankedCache;
 }
@@ -71,8 +74,16 @@ function loadout(members: [string, number][]) {
   });
 }
 
-/** ข้อมูลสกิลไม่ครบ: แถวในสกิลที่ใช้ในรอบ ไม่มีค่าที่เลเวล 12 ขึ้นไป */
+/**
+ * ตัวที่คะแนนต่ำกว่าจริงเพราะกลไกหลักตัวคำนวณยังไม่นับ — ได้ดาวกำกับบนหน้า Tier list
+ * mad (M.A.D.): ดาเมจต่อเนื่อง Ignition 160% ATK และระเบิดเป็ดของสกิลสนับสนุน (ตัวคำนวณนับแค่การตีตรง ~ 21,000 ต่อรอบ)
+ * เอาออกจากรายการนี้เมื่อตัวคำนวณรองรับแล้ว
+ */
+const UNDERSTATED = new Set(["mad"]);
+
+/** ข้อมูลสกิลไม่ครบ: แถวในสกิลที่ใช้ในรอบ ไม่มีค่าที่เลเวล 12 ขึ้นไป หรือกลไกหลักยังไม่ถูกนับ */
 function isIncomplete(c: Character): boolean {
+  if (UNDERSTATED.has(c.id)) return true;
   return (["basic", "switch", "special", "ultimate"] as const).some((k) =>
     (c.skills?.[k]?.values ?? []).some((r) => r.unit === "percent" && !r.scaling.slice(11).some((v) => v !== null && v !== undefined)),
   );

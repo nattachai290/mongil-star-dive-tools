@@ -456,10 +456,13 @@ check("yes แปะป้ายสองภาษา", linkableBadge("yes")?.th
 // ---------- Tier list ----------
 {
   const list = tierList();
-  // ตัวที่ยังคิดคะแนนไม่ได้ (สกิลไม่ครบสี่ช่อง หรือสายดาเมจที่ตัวคำนวณได้ดาเมจเดี่ยว 0) ไม่เข้าอันดับ — ครบเมื่อไหร่ค่อยเข้าเอง
+  // ตัวที่ยังคิดคะแนนไม่ได้ (สกิลไม่ครบสี่ช่อง หรือสายดาเมจที่ตัวคำนวณหาแถวดาเมจได้ไม่ครบสี่ท่า) ไม่เข้าอันดับ — ครบเมื่อไหร่ค่อยเข้าเอง
   const ranked = rankedCharacters();
   check("Tier list มีตัวที่คิดคะแนนได้ทุกตัว", list.length === ranked.length, `${list.length} / ${ranked.length}`);
-  check("Tier list ไม่มีตัวที่สกิลไม่ครบหรือได้ดาเมจ 0", ranked.every((c) => (["basic", "switch", "special", "ultimate"] as const).every((k) => c.skills?.[k]) && (c.role === "supporter" || teamDamage(buildLoadout.parse({ awaken: 0, members: [{ characterId: c.id, awaken: 0 }] })).total > 0)));
+  check(
+    "Tier list ไม่มีตัวสายดาเมจที่ได้แถวดาเมจไม่ครบสี่ท่า",
+    ranked.every((c) => c.role === "supporter" || teamDamage(buildLoadout.parse({ awaken: 0, members: [{ characterId: c.id, awaken: 0 }] })).members[0].skills.length === 4),
+  );
   const covers = list.every((e) => e.ranges[0].from === 0 && e.ranges.at(-1)!.to === 6 && e.ranges.every((r, i) => i === 0 || r.from === e.ranges[i - 1].to + 1));
   check("ช่วงปลุกพลังต่อกันครบ 0–6 ทุกตัว", covers);
   const merged = list.every((e) => e.ranges.every((r, i) => i === 0 || r.tier !== e.ranges[i - 1].tier));
