@@ -456,7 +456,10 @@ check("yes แปะป้ายสองภาษา", linkableBadge("yes")?.th
 // ---------- Tier list ----------
 {
   const list = tierList();
-  check("Tier list มีตัวละครครบทุกตัว", list.length === CHARACTERS.length, `${list.length} / ${CHARACTERS.length}`);
+  // ตัวที่ยังมีสกิลไม่ครบสี่ช่อง (ตัวใหม่ที่เห็นจอมาแค่บางส่วน) ไม่เข้าอันดับ — ครบเมื่อไหร่ค่อยเข้าเอง
+  const ranked = CHARACTERS.filter((c) => (["basic", "switch", "special", "ultimate"] as const).every((k) => c.skills?.[k]));
+  check("Tier list มีตัวละครที่สกิลครบสี่ช่องทุกตัว", list.length === ranked.length, `${list.length} / ${ranked.length}`);
+  check("Tier list ไม่มีตัวที่สกิลไม่ครบ", list.every((e) => ranked.some((c) => c.id === e.characterId)));
   const covers = list.every((e) => e.ranges[0].from === 0 && e.ranges.at(-1)!.to === 6 && e.ranges.every((r, i) => i === 0 || r.from === e.ranges[i - 1].to + 1));
   check("ช่วงปลุกพลังต่อกันครบ 0–6 ทุกตัว", covers);
   const merged = list.every((e) => e.ranges.every((r, i) => i === 0 || r.tier !== e.ranges[i - 1].tier));

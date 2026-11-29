@@ -44,6 +44,13 @@ export type TierEntry = {
 
 const groupOf = (c: Character): TierGroup => (c.role === "supporter" ? "support" : "dps");
 
+/**
+ * ตัวที่ยังไม่มีสกิลครบสี่ช่องของรอบ (ตีปกติ สับเปลี่ยน พิเศษ อัลติเมต) ไม่เข้าอันดับ
+ * คะแนนจากสกิลครึ่งเดียวเทียบกับตัวอื่นไม่ได้ และจะลากเปอร์เซ็นไทล์ของทุกตัวเพี้ยนตามไปด้วย
+ * (ตัวใหม่ที่เห็นจอมาแค่บางส่วน — M.A.D. 2026-11-29 ได้คะแนน 0 อยู่ tier 7) ครบเมื่อไหร่ค่อยเข้าเอง
+ */
+const RANKED = CHARACTERS.filter((c) => (["basic", "switch", "special", "ultimate"] as const).every((k) => c.skills?.[k]));
+
 function loadout(members: [string, number][]) {
   return buildLoadout.parse({
     awaken: 0,
@@ -65,9 +72,9 @@ function isIncomplete(c: Character): boolean {
 
 function scores(): Map<string, number[]> {
   const out = new Map<string, number[]>();
-  const dps = CHARACTERS.filter((c) => groupOf(c) === "dps");
+  const dps = RANKED.filter((c) => groupOf(c) === "dps");
   const solo = new Map(dps.map((d) => [d.id, teamDamage(loadout([[d.id, 0]])).total]));
-  for (const c of CHARACTERS) {
+  for (const c of RANKED) {
     if (groupOf(c) === "dps") {
       out.set(c.id, STAGES.map((a) => teamDamage(loadout([[c.id, a]])).total));
       continue;
@@ -92,7 +99,7 @@ export function tierList(): TierEntry[] {
   const sc = scores();
   const entries: TierEntry[] = [];
   for (const group of ["dps", "support"] as const) {
-    const chars = CHARACTERS.filter((c) => groupOf(c) === group);
+    const chars = RANKED.filter((c) => groupOf(c) === group);
     const all = chars.flatMap((c) => sc.get(c.id) ?? []).sort((a, b) => b - a);
     const tierOf = (v: number): Tier => {
       // ลำดับของคะแนนนี้ในกลุ่ม (คะแนนเท่ากันได้ลำดับเดียวกัน)

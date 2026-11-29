@@ -1,0 +1,387 @@
+{
+  "id": "mad",
+  "name": {
+    "th": "M.A.D."
+  },
+  "element": "fire",
+  "role": "assassin",
+  "range": "ranged",
+  "stats": {
+    "atLevel": 60,
+    "hp": 9272,
+    "atk": 2155,
+    "def": 638,
+    "critRate": 5,
+    "critDmg": 50
+  },
+  "otherStats": [
+    {
+      "kind": "buff",
+      "stat": "suppressionDmg",
+      "value": 12.18,
+      "unit": "percent",
+      "target": "self",
+      "trigger": "passive"
+    },
+    {
+      "kind": "buff",
+      "stat": "dmgDealt",
+      "scopes": [
+        "weaknessHit"
+      ],
+      "value": 125,
+      "unit": "percent",
+      "target": "self",
+      "trigger": "passive"
+    },
+    {
+      "kind": "buff",
+      "stat": "energyGain",
+      "value": 100,
+      "unit": "percent",
+      "target": "self",
+      "trigger": "passive"
+    },
+    {
+      "kind": "buff",
+      "stat": "stamina",
+      "value": 100,
+      "unit": "flat",
+      "target": "self",
+      "trigger": "passive"
+    },
+    {
+      "kind": "buff",
+      "stat": "assassinPower",
+      "value": 1078,
+      "unit": "flat",
+      "target": "self",
+      "trigger": "passive"
+    }
+  ],
+  "awaken": [],
+  "skills": {
+    "basic": {
+      "name": {
+        "th": "บูม!"
+      },
+      "desc": {
+        "th": "ขว้างระเบิดเป็ดใส่ศัตรู สร้างดาเมจธาตุไฟ เมื่อโจมตีครั้งสุดท้าย จะตีลูกกระสุน สร้างดาเมจธาตุไฟแก่ศัตรู และมอบเอฟเฟกต์ร่องรอยระเบิด"
+      },
+      "damageType": "fire",
+      "effects": [],
+      "values": [
+        {
+          "label": {
+            "th": "ดาเมจโจมตี ขั้น 1"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            6.5,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 1
+        },
+        {
+          "label": {
+            "th": "ดาเมจโจมตี ขั้น 2"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            6.5,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 1
+        },
+        {
+          "label": {
+            "th": "ดาเมจโจมตี ขั้น 3"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            11.8,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 1
+        },
+        {
+          "label": {
+            "th": "ดาเมจโจมตี ขั้น 4"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            32.5,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 1
+        },
+        {
+          "label": {
+            "th": "เวลาแสดงผลร่องรอยระเบิด"
+          },
+          "unit": "seconds",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            10,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 1
+        },
+        {
+          "label": {
+            "th": "ดาเมจโจมตีฉับพลัน"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            99.5,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": {
+            "th": "ดาเมจหลบหลีกโต้กลับ"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            224,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    "ultimate": {
+      "name": {
+        "th": "การระเบิดที่งดงามที่สุด"
+      },
+      "desc": {
+        "th": "ยิงขีปนาวุธเป็ดสุดยอดผลงานที่ทุ่มเทสร้างใส่ศัตรู สร้างดาเมจธาตุไฟ และมอบเอฟเฟกต์อ่อนแอต่อไฟ พร้อมทั้งมอบเอฟเฟกต์เผาไหม้"
+      },
+      "damageType": "fire",
+      "effects": [
+        {
+          "kind": "debuff",
+          "stat": "dmgTaken",
+          "scopes": [
+            "weaknessHit"
+          ],
+          "value": 7.5,
+          "unit": "percent",
+          "target": "enemy",
+          "trigger": "onUltimateHit",
+          "durationSec": 20,
+          "condition": {
+            "note": {
+              "th": "เผาไหม้ · เพิ่มดาเมจธาตุจุดอ่อนที่ได้รับ"
+            }
+          }
+        }
+      ],
+      "values": [
+        {
+          "label": {
+            "th": "ดาเมจ"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            408.5,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 1
+        },
+        {
+          "label": {
+            "th": "เวลาแสดงผลเอฟเฟกต์เผาไหม้"
+          },
+          "unit": "seconds",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            20,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 1
+        },
+        {
+          "label": {
+            "th": "เวลาแสดงผลเอฟเฟกต์อ่อนแอต่อไฟ"
+          },
+          "unit": "seconds",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            5,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 1
+        }
+      ]
+    }
+  },
+  "statuses": [
+    {
+      "name": {
+        "th": "เผาไหม้"
+      },
+      "desc": {
+        "th": "ได้รับดาเมจต่อเนื่องธาตุไฟ 160% ของพลังโจมตี M.A.D. และเพิ่มดาเมจธาตุจุดอ่อนที่ได้รับ 7.5% ในระหว่างที่เอฟเฟกต์นี้ยังคงแสดงผล จะไม่ได้รับเอฟเฟกต์ร่องรอยระเบิด"
+      },
+      "effects": []
+    },
+    {
+      "name": {
+        "th": "เอฟเฟกต์อ่อนแอต่อไฟ"
+      },
+      "desc": {
+        "th": "ได้รับดาเมจต่อเนื่องธาตุไฟและลดพลังต้านทานธาตุไฟ 15%"
+      },
+      "effects": []
+    }
+  ],
+  "images": {
+    "portrait": "mad-portrait.webp"
+  },
+  "source": {
+    "verifiedAt": "2026-11-29",
+    "gameVersion": "unknown",
+    "by": "in-game",
+    "readIn": [
+      "th"
+    ],
+    "note": "**ตัวละครใหม่ M.A.D.** อ่านจากจอ **พรีวิวตัวละคร ภาษาไทย** 2026-11-29 (ข้อมูล · ข้อมูลรายละเอียดค่าพลัง · โจมตีพื้นฐาน Lv.12 · อัลติเมต Lv.12 + รายละเอียดเอฟเฟกต์เผาไหม้/อ่อนแอต่อไฟ) | สเลเยอร์ (= Assassin) · ไฟ · ระยะไกล · เลเวล 60 | **ยังไม่รู้ว่ากี่ดาว** — จอ Info ขึ้นสี่ดาวแต่ดาวแถวนั้นไม่ใช่ความหายาก (ดู schema) · ค่า Suppression DMG 12.18% / Assassin 1,078 เป็นแบบเดียวกับตัว 5 ดาว (Esther / Brisshell) แต่ยังไม่มีใครบอก จึงไม่ใส่ rarity | ค่าพลังห้าค่าหลักจากจอ Info (ไม่ติดอุปกรณ์/อาหาร Crit 5% / 50% เป็นค่าฐาน): ATK 2,155 · DEF 638 · HP 9,272 | Detailed Stats: Suppression DMG Boost 12.18% · Assassin 1,078 · Elemental Weakness 125% · Ultimate Charge 100% · Max Stamina 100 (Slayer = ชื่อไทยของบทบาท Assassin ตามตารางใน DATA-FOR-AI) | **ชื่อ M.A.D. จอไทยเขียนเป็นตัวอักษรละติน** ยังไม่เห็นจออังกฤษ จึงใส่เฉพาะ th | รูป portrait ตัดจากจอ Info 380x380 (x770–1150, y290–670 จากจอ 1920x1080) ขยายเป็น 400x400 | คำแนะนำตัวละครเป็นคำบรรยาย ไม่เก็บ | ชื่อสกิลทั้งสองเป็นไทยอย่างเดียว ไม่แปลกลับเป็นอังกฤษ | โจมตีพื้นฐาน ย่อหน้าเดียว · แถวขั้น 1–4 กับเวลาแสดงผลร่องรอยระเบิดผูกย่อหน้านั้น (line 1) · ฉับพลัน/หลบหลีกโต้กลับไม่มีคำอธิบายในย่อหน้า จึงไม่ใส่ line | อัลติเมต: เอฟเฟกต์เผาไหม้ เพิ่มดาเมจธาตุจุดอ่อนที่ได้รับ 7.5% นาน 20 วินาที เก็บเป็น effect debuff dmgTaken weaknessHit ตามแบบ Francis ปลุก 6 (ศัตรูเป็นเป้า · onUltimateHit) · ส่วน \"ดาเมจต่อเนื่องธาตุไฟ 160% ของพลังโจมตี\" กับ \"ไม่ได้รับเอฟเฟกต์ร่องรอยระเบิด\" ตัวคำนวณยังไม่รองรับ เก็บเป็นข้อความในสถานะเผาไหม้ | **ยังขาด:** ชื่อ/ข้อความของสกิลสับเปลี่ยน สกิลพิเศษ แพสซีฟ การชี้นำ · ปลุกพลัง 1–6 · สถานะ ร่องรอยระเบิด (ยังไม่มีจอรายละเอียด) · จออังกฤษทุกจอ"
+  }
+}
