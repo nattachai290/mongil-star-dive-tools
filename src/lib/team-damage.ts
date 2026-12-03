@@ -34,7 +34,7 @@ export type CycleSkill = (typeof CYCLE_SKILLS)[number];
  *  Target Bonus = ดาเมจเพิ่มเติมเฉพาะเป้าหมายที่ติดสถานะ (M.A.D.) · Duck Bomb = ระเบิดเป็ดของสกิลสนับสนุน M.A.D. (เพื่อนตีโดนถึงออก ไม่ใช่ท่าในรอบ) */
 const DMG_ROW = /DMG/;
 const NOT_CYCLE_ROW =
-  /Boost|Reduction|Ratio|Rate|Heal|Recovery|Max|Air Counter|Evasion Counter|Charge Attack|Tag-out|Support|Enhanced|Variant|Taken|Conversion|Cooldown|Duration|Target Bonus|Duck Bomb/i;
+  /Boost|Reduction|Ratio|Rate|Heal|Recovery|Max|Air Counter|Evasion Counter|Charge Attack|Tag-out|Support|Enhanced|Variant|Taken|Conversion|Cooldown|Duration|Target Bonus|Duck Bomb|Spread Stacks/i;
 
 export type SkillRow = { label: LocalizedText; value: number };
 export type SkillDamage = {

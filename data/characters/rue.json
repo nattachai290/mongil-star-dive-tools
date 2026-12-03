@@ -184,6 +184,34 @@
         }
       ],
       "skillLevelBonus": 2
+    },
+    {
+      "stage": 6,
+      "name": {
+        "en": "Limiter Release"
+      },
+      "desc": {
+        "en": "Using the Tag-out Skill or entering Data Overflow grants Lightning teammates a Crit DMG Boost of 18.6% and a DMG Boost Against Boss Enemies of 5.6% for 15s. / The total DMG of the 1st, 2nd, and 3rd Hits of the Enhanced Basic Attack each further increases by 80%, and the 2nd Hit of the Enhanced Basic Attack grants Overcharge. If the 3rd Hit of the Enhanced Basic Attack is used while Overcharge is active, Overcharge is consumed instead of Weakness Data, and Data Overflow does not end. / The Passive Trait Analysis – Annihilation Data Share is enhanced, changing its Skill DMG Boost to 95%."
+      },
+      "effects": [
+        {
+          "kind": "buff",
+          "stat": "critDmg",
+          "value": 18.6,
+          "unit": "percent",
+          "target": "team",
+          "trigger": "onTagOutSkill",
+          "durationSec": 15,
+          "condition": {
+            "teammateElement": "lightning",
+            "teammatesOnly": true,
+            "selfMet": true,
+            "note": {
+              "en": "Tag-out Skill or entering Data Overflow · Lightning teammates"
+            }
+          }
+        }
+      ]
     }
   ],
   "skills": {
@@ -495,9 +523,386 @@
           ]
         }
       ]
+    },
+    "switch": {
+      "name": {
+        "en": "Start Hacking"
+      },
+      "desc": {
+        "en": "It also grants Hacking Data to Lightning teammates other than Rue. If Weakness Data was at max stacks, those teammates also gain Firewall Protocol. The values of the granted Firewall Protocol are the same as those of her Special Skill."
+      },
+      "damageType": "lightning",
+      "effects": [],
+      "values": [
+        {
+          "label": {
+            "en": "Switch Skill DMG"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            112.2,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": {
+            "en": "Tag-out Skill DMG"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            8,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": {
+            "en": "Bonus DMG to enemies with 4+ Weakness Activation – Spread Stacks"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            72.7,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": {
+            "en": "Lightning Affliction Duration"
+          },
+          "unit": "seconds",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            5,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": {
+            "en": "Weakness Activation – Spread Duration"
+          },
+          "unit": "seconds",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            15,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": {
+            "en": "Hacking Data Duration"
+          },
+          "unit": "seconds",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            20,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": {
+            "en": "Hacking Data's Lightning DMG Boost"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            18.2,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": {
+            "en": "Hacking Data: Crit DMG Boost per 1% Crit Rate"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            0.38,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    "special": {
+      "name": {
+        "en": "Short Circuit"
+      },
+      "desc": {
+        "en": "Rue slashes repeatedly with her skate blades in midair, dealing Lightning DMG and collecting Weakness Data. / Using this skill grants Firewall Protocol. Firewall Protocol's Shield HP further increases by a portion of Rue's Crit Rate."
+      },
+      "damageType": "lightning",
+      "effects": [],
+      "values": [
+        {
+          "label": {
+            "en": "DMG"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            191.6,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 1
+        },
+        {
+          "label": {
+            "en": "Firewall Protocol Shield Base HP"
+          },
+          "unit": "flat",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            2800,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 2
+        },
+        {
+          "label": {
+            "en": "Firewall Protocol Duration"
+          },
+          "unit": "seconds",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            15,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 2
+        },
+        {
+          "label": {
+            "en": "Firewall Protocol Bonus HP per 1% Crit Rate"
+          },
+          "unit": "flat",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            100,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 2
+        },
+        {
+          "label": {
+            "en": "Cooldown"
+          },
+          "unit": "seconds",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            10.5,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ]
     }
   },
-  "statuses": [],
+  "statuses": [
+    {
+      "name": {
+        "en": "Weakness Activation – Spread"
+      },
+      "desc": {
+        "en": "Lightning RES decreases by 2.1%. (Max Stacks: 4, New stacks reset the duration)"
+      },
+      "effects": []
+    },
+    {
+      "name": {
+        "en": "Hacking Data"
+      },
+      "desc": {
+        "en": "Lightning DMG increases by 18.25%, and Crit DMG increases by 0.38% for every 1% of Rue's Crit Rate."
+      },
+      "effects": []
+    },
+    {
+      "name": {
+        "en": "Firewall Protocol"
+      },
+      "desc": {
+        "en": "Blocks 2,800 DMG and prevents being staggered by enemy attacks."
+      },
+      "effects": []
+    },
+    {
+      "name": {
+        "en": "Lightning Affliction"
+      },
+      "desc": {
+        "en": "Afflicted targets take Lightning DMG over time, and Lightning RES decreases by 15%."
+      },
+      "effects": []
+    }
+  ],
   "images": {
     "portrait": "rue-portrait.webp"
   },
@@ -508,6 +913,6 @@
     "readIn": [
       "en"
     ],
-    "note": "**ตัวละครใหม่ Rue** อ่านจากจอ **Character Preview ภาษาอังกฤษ** 2026-12-03 (Info · Detailed Stats · Basic Attack Data Scraping Lv.12 สองจอเลื่อนลง) | Support (= ซัพพอร์ตเตอร์) · Lightning · Melee · เลเวล 60 | **ยังไม่รู้กี่ดาว** — ดาวบนจอ Info ขึ้นสี่ดวงแต่ไม่ใช่ความหายาก · Support DMG Boost 12.18% / Support 1,078 เป็นแบบเดียวกับตัว 5 ดาว (Jiwon / Narae) แต่ยังไม่มีใครบอก จึงไม่ใส่ rarity | ค่าพลังห้าค่าหลัก (Crit 5%/50% เป็นค่าฐาน): ATK 1,908 · DEF 656 · HP 10,243 | Detailed Stats: Support DMG Boost 12.18% · Support 1,078 · Elemental Weakness 125% · Ultimate Gauge Charge 100% · Max Stamina 100 | คำแนะนำตัวละครเป็นคำบรรยาย ไม่เก็บ | รูป portrait ตัดจากจอ Info 380x380 (x735–1115, y130–510) ขยายเป็น 400x400 | โจมตีพื้นฐาน 12 แถวตรงจอ · ห้าย่อหน้า (Data Overflow: ... ต่อกับหัวข้อ) · line: 1st–4th = ย่อหน้า 1 · 5th Hit + Weakness Activation Duration = ย่อหน้า 3 · Enhanced 1st–3rd = ย่อหน้า 4 · Charge/Air/Evasion ไม่ใส่ | ปุ่ม Effects ของโจมตีพื้นฐานยังไม่ได้เปิด → ไม่มีสถานะ Weakness Data / Data Overflow / Weakness Activation (ข้อความอธิบายอยู่ในคำอธิบายสกิล) | **ยังขาด:** สกิลสับเปลี่ยน พิเศษ อัลติเมต แพสซีฟ การชี้นำ (เห็นแค่ชื่อ Guidance of Lightning Lv.12 และ Passive Trait Lv.1 บนวงสกิล) · ปลุกพลัง 6 · จอไทย · ตัวคำนวณ/Tier list จะข้ามจนกว่าสกิลครบ | **2026-12-03 ปลุกพลัง 1–5** (จอ Character Preview อังกฤษ · ขั้นล็อกหมด) Scathing Critic · No Wasting Resources · Classified Data Secured · New Body, New Life · A Choice for Myself — **ขั้น 6 ยังไม่เห็น** | effect ที่ใส่: A1 Crit +15% ตัวเอง + ATK +20% 20 วิ ให้ทีมสายฟ้า · A2 ดาเมจสายฟ้า +7% ต่อชั้น (สูงสุด 4) ให้เพื่อนสายฟ้า + ดาเมจสายฟ้าตัวเอง +25% 3 วิ · A3/A5 skillLevelBonus +2 · A5 โจมตีพื้นฐาน +6% | **ยังเป็นข้อความ:** Weakness Data ซ้อนเพิ่ม · Firewall Protocol · สกิลสนับสนุน 600% ATK · ฮีล · Weakness Activation – Spread ลด DEF/RES (A4) · Enhanced 1–3 +16% (A4) · ค่า Skill DMG Boost ของแพสซีฟ Analysis – Annihilation Data Share 40/45/55% (ยังไม่เห็นค่าฐาน) · ชื่อสถานะ Firewall Protocol / Weakness Activation – Spread ยังไม่เห็นป๊อปอัป"
+    "note": "**ตัวละครใหม่ Rue** อ่านจากจอ **Character Preview ภาษาอังกฤษ** 2026-12-03 (Info · Detailed Stats · Basic Attack Data Scraping Lv.12 สองจอเลื่อนลง) | Support (= ซัพพอร์ตเตอร์) · Lightning · Melee · เลเวล 60 | **ยังไม่รู้กี่ดาว** — ดาวบนจอ Info ขึ้นสี่ดวงแต่ไม่ใช่ความหายาก · Support DMG Boost 12.18% / Support 1,078 เป็นแบบเดียวกับตัว 5 ดาว (Jiwon / Narae) แต่ยังไม่มีใครบอก จึงไม่ใส่ rarity | ค่าพลังห้าค่าหลัก (Crit 5%/50% เป็นค่าฐาน): ATK 1,908 · DEF 656 · HP 10,243 | Detailed Stats: Support DMG Boost 12.18% · Support 1,078 · Elemental Weakness 125% · Ultimate Gauge Charge 100% · Max Stamina 100 | คำแนะนำตัวละครเป็นคำบรรยาย ไม่เก็บ | รูป portrait ตัดจากจอ Info 380x380 (x735–1115, y130–510) ขยายเป็น 400x400 | โจมตีพื้นฐาน 12 แถวตรงจอ · ห้าย่อหน้า (Data Overflow: ... ต่อกับหัวข้อ) · line: 1st–4th = ย่อหน้า 1 · 5th Hit + Weakness Activation Duration = ย่อหน้า 3 · Enhanced 1st–3rd = ย่อหน้า 4 · Charge/Air/Evasion ไม่ใส่ | ปุ่ม Effects ของโจมตีพื้นฐานยังไม่ได้เปิด → ไม่มีสถานะ Weakness Data / Data Overflow / Weakness Activation (ข้อความอธิบายอยู่ในคำอธิบายสกิล) | **ยังขาด:** สกิลสับเปลี่ยน พิเศษ อัลติเมต แพสซีฟ การชี้นำ (เห็นแค่ชื่อ Guidance of Lightning Lv.12 และ Passive Trait Lv.1 บนวงสกิล) · จอไทย · ตัวคำนวณ/Tier list จะข้ามจนกว่าสกิลครบ | **2026-12-03 ปลุกพลัง 1–5** (จอ Character Preview อังกฤษ · ขั้นล็อกหมด) Scathing Critic · No Wasting Resources · Classified Data Secured · New Body, New Life · A Choice for Myself — **ขั้น 6 ยังไม่เห็น** | effect ที่ใส่: A1 Crit +15% ตัวเอง + ATK +20% 20 วิ ให้ทีมสายฟ้า · A2 ดาเมจสายฟ้า +7% ต่อชั้น (สูงสุด 4) ให้เพื่อนสายฟ้า + ดาเมจสายฟ้าตัวเอง +25% 3 วิ · A3/A5 skillLevelBonus +2 · A5 โจมตีพื้นฐาน +6% | **ยังเป็นข้อความ:** Weakness Data ซ้อนเพิ่ม · Firewall Protocol · สกิลสนับสนุน 600% ATK · ฮีล · Weakness Activation – Spread ลด DEF/RES (A4) · Enhanced 1–3 +16% (A4) · ค่า Skill DMG Boost ของแพสซีฟ Analysis – Annihilation Data Share 40/45/55% (ยังไม่เห็นค่าฐาน) · ชื่อสถานะ Firewall Protocol / Weakness Activation – Spread ยังไม่เห็นป๊อปอัป | **2026-12-03 รอบสอง (อังกฤษ)** สกิลสับเปลี่ยน Start Hacking (**เห็นแค่ย่อหน้าท้ายของคำอธิบาย** + ตารางแปดแถว + ป๊อปอัป) · สกิลพิเศษ Short Circuit (ครบ + ตารางห้าแถว + ป๊อปอัป) · ปลุกพลัง 6 Limiter Release · สถานะ Weakness Activation – Spread / Hacking Data / Firewall Protocol (ค่า 2,800 จากป๊อปอัปสกิลพิเศษ · ป๊อปอัปสับเปลี่ยนเขียน \"a certain amount\") / Lightning Affliction | คำอธิบายสับเปลี่ยนส่วนต้นยังไม่เห็น (จอเลื่อนอยู่) · A6 ใส่ effect แค่ Crit DMG +18.6% ให้ทีมสายฟ้า · DMG vs Boss +5.6% และ Enhanced +80% ยังเป็นข้อความ | **ยังขาด:** อัลติเมต แพสซีฟ การชี้นำ · ย่อหน้าต้นของสับเปลี่ยน · Weakness Activation / Overcharge / Data Overflow (ป๊อปอัป) · จอไทย · กี่ดาว"
   }
 }
