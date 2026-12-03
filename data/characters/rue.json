@@ -529,7 +529,7 @@
         "en": "Start Hacking"
       },
       "desc": {
-        "en": "It also grants Hacking Data to Lightning teammates other than Rue. If Weakness Data was at max stacks, those teammates also gain Firewall Protocol. The values of the granted Firewall Protocol are the same as those of her Special Skill."
+        "en": "Rue appears near an enemy and dashes in for a downward strike, then an upward strike, dealing Lightning DMG and collecting Weakness Data. / [Tag-out Skill] When switching to another teammate with at least 1 stack of Weakness Data and while not in Data Overflow, Rue uses her Tag-out Skill, dealing Lightning DMG and inflicting Lightning Affliction. / The Tag-out Skill consumes all held Weakness Data and inflicts Weakness Activation – Spread on nearby enemies, with as many stacks as were consumed. This effect does not stack with other Weakness Activation effects. Enemies with 4 or more stacks take additional Lightning DMG. / It also grants Hacking Data to Lightning teammates other than Rue. If Weakness Data was at max stacks, those teammates also gain Firewall Protocol. The values of the granted Firewall Protocol are the same as those of her Special Skill."
       },
       "damageType": "lightning",
       "effects": [],
@@ -1063,6 +1063,93 @@
         }
       ],
       "values": []
+    },
+    "ultimate": {
+      "name": {
+        "en": "Void Data Mining"
+      },
+      "desc": {
+        "en": "Rue infiltrates the Void, crossing its boundaries to deal Lightning DMG and inflict Lightning Affliction. She then escapes the Void, triggering an additional explosion that deals Lightning DMG. Using this skill collects Weakness Data."
+      },
+      "damageType": "lightning",
+      "effects": [],
+      "values": [
+        {
+          "label": {
+            "en": "DMG"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            421.9,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 1
+        },
+        {
+          "label": {
+            "en": "Bonus Explosion DMG"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            227.2,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 1
+        },
+        {
+          "label": {
+            "en": "Lightning Affliction Duration"
+          },
+          "unit": "seconds",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            5,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 1
+        }
+      ]
     }
   },
   "statuses": [
@@ -1140,6 +1227,7 @@
     "readIn": [
       "en"
     ],
-    "note": "**ตัวละครใหม่ Rue** อ่านจากจอ **Character Preview ภาษาอังกฤษ** 2026-12-03 (Info · Detailed Stats · Basic Attack Data Scraping Lv.12 สองจอเลื่อนลง) | Support (= ซัพพอร์ตเตอร์) · Lightning · Melee · เลเวล 60 | **ยังไม่รู้กี่ดาว** — ดาวบนจอ Info ขึ้นสี่ดวงแต่ไม่ใช่ความหายาก · Support DMG Boost 12.18% / Support 1,078 เป็นแบบเดียวกับตัว 5 ดาว (Jiwon / Narae) แต่ยังไม่มีใครบอก จึงไม่ใส่ rarity | ค่าพลังห้าค่าหลัก (Crit 5%/50% เป็นค่าฐาน): ATK 1,908 · DEF 656 · HP 10,243 | Detailed Stats: Support DMG Boost 12.18% · Support 1,078 · Elemental Weakness 125% · Ultimate Gauge Charge 100% · Max Stamina 100 | คำแนะนำตัวละครเป็นคำบรรยาย ไม่เก็บ | รูป portrait ตัดจากจอ Info 380x380 (x735–1115, y130–510) ขยายเป็น 400x400 | โจมตีพื้นฐาน 12 แถวตรงจอ · ห้าย่อหน้า (Data Overflow: ... ต่อกับหัวข้อ) · line: 1st–4th = ย่อหน้า 1 · 5th Hit + Weakness Activation Duration = ย่อหน้า 3 · Enhanced 1st–3rd = ย่อหน้า 4 · Charge/Air/Evasion ไม่ใส่ | ปุ่ม Effects ของโจมตีพื้นฐานยังไม่ได้เปิด → ไม่มีสถานะ Weakness Data / Data Overflow / Weakness Activation (ข้อความอธิบายอยู่ในคำอธิบายสกิล) | **ยังขาด:** สกิลสับเปลี่ยน พิเศษ อัลติเมต แพสซีฟ การชี้นำ (เห็นแค่ชื่อ Guidance of Lightning Lv.12 และ Passive Trait Lv.1 บนวงสกิล) · จอไทย · ตัวคำนวณ/Tier list จะข้ามจนกว่าสกิลครบ | **2026-12-03 ปลุกพลัง 1–5** (จอ Character Preview อังกฤษ · ขั้นล็อกหมด) Scathing Critic · No Wasting Resources · Classified Data Secured · New Body, New Life · A Choice for Myself — **ขั้น 6 ยังไม่เห็น** | effect ที่ใส่: A1 Crit +15% ตัวเอง + ATK +20% 20 วิ ให้ทีมสายฟ้า · A2 ดาเมจสายฟ้า +7% ต่อชั้น (สูงสุด 4) ให้เพื่อนสายฟ้า + ดาเมจสายฟ้าตัวเอง +25% 3 วิ · A3/A5 skillLevelBonus +2 · A5 โจมตีพื้นฐาน +6% | **ยังเป็นข้อความ:** Weakness Data ซ้อนเพิ่ม · Firewall Protocol · สกิลสนับสนุน 600% ATK · ฮีล · Weakness Activation – Spread ลด DEF/RES (A4) · Enhanced 1–3 +16% (A4) · ค่า Skill DMG Boost ของแพสซีฟ Analysis – Annihilation Data Share 40/45/55% (ยังไม่เห็นค่าฐาน) · ชื่อสถานะ Firewall Protocol / Weakness Activation – Spread ยังไม่เห็นป๊อปอัป | **2026-12-03 รอบสอง (อังกฤษ)** สกิลสับเปลี่ยน Start Hacking (**เห็นแค่ย่อหน้าท้ายของคำอธิบาย** + ตารางแปดแถว + ป๊อปอัป) · สกิลพิเศษ Short Circuit (ครบ + ตารางห้าแถว + ป๊อปอัป) · ปลุกพลัง 6 Limiter Release · สถานะ Weakness Activation – Spread / Hacking Data / Firewall Protocol (ค่า 2,800 จากป๊อปอัปสกิลพิเศษ · ป๊อปอัปสับเปลี่ยนเขียน \"a certain amount\") / Lightning Affliction | คำอธิบายสับเปลี่ยนส่วนต้นยังไม่เห็น (จอเลื่อนอยู่) · A6 ใส่ effect แค่ Crit DMG +18.6% ให้ทีมสายฟ้า · DMG vs Boss +5.6% และ Enhanced +80% ยังเป็นข้อความ | **ยังขาด:** อัลติเมต แพสซีฟ การชี้นำ · ย่อหน้าต้นของสับเปลี่ยน · Weakness Activation / Overcharge / Data Overflow (ป๊อปอัป) · จอไทย · กี่ดาว | **2026-12-03 รอบสาม (อังกฤษ)** แพสซีฟ Analysis Protocol (เจ็ดแถว · Lv.1) + ป๊อปอัป Annihilation Mode / Data Share · การชี้นำ Enhanced Combat Protocol (Lv.12 · ดาเมจสายฟ้า +27.7% 12 วิ เมื่อใช้สับเปลี่ยน → ตัวเอง ไม่ระบุเป้าหมาย · ลดดาเมจที่ได้รับของทีมสายฟ้า 23% เก็บเป็นข้อความ) · ป๊อปอัป Weakness Activation (ลด Lightning RES 5%) | **ไม่ใส่ effect ของแพสซีฟ:** Annihilation Mode (ดาเมจโจมตีพื้นฐาน/พิเศษ/อัลติเมต +200%) และ Data Share (+32.5% ให้เพื่อนสายฟ้า) ทำงานเมื่อทีมมีเพื่อน 2 คนที่บทบาทต่างจาก Rue — ตัวคำนวณยังเช็กเงื่อนไขนี้ไม่ได้ จึงเก็บเป็นข้อความในสถานะ ไม่นับ (ตัวเลข 200% ใหญ่มาก ไม่อยากนับผิด) | **ยังขาด:** อัลติเมต · ย่อหน้าต้นของสับเปลี่ยน · Overcharge / Data Overflow (ป๊อปอัป) · จอไทย · กี่ดาว"
-  }
+    "note": "**ตัวละครใหม่ Rue** อ่านจากจอ **Character Preview ภาษาอังกฤษ** 2026-12-03 (Info · Detailed Stats · Basic Attack Data Scraping Lv.12 สองจอเลื่อนลง) | Support (= ซัพพอร์ตเตอร์) · Lightning · Melee · เลเวล 60 | **5 ดาว (ผู้เล่นบอก 2026-12-03)** — ดาวบนจอ Info ขึ้นสี่ดวงแต่ไม่ใช่ความหายาก · ตรงแบบตัว 5 ดาว (Jiwon / Narae) | ค่าพลังห้าค่าหลัก (Crit 5%/50% เป็นค่าฐาน): ATK 1,908 · DEF 656 · HP 10,243 | Detailed Stats: Support DMG Boost 12.18% · Support 1,078 · Elemental Weakness 125% · Ultimate Gauge Charge 100% · Max Stamina 100 | คำแนะนำตัวละครเป็นคำบรรยาย ไม่เก็บ | รูป portrait ตัดจากจอ Info 380x380 (x735–1115, y130–510) ขยายเป็น 400x400 | โจมตีพื้นฐาน 12 แถวตรงจอ · ห้าย่อหน้า (Data Overflow: ... ต่อกับหัวข้อ) · line: 1st–4th = ย่อหน้า 1 · 5th Hit + Weakness Activation Duration = ย่อหน้า 3 · Enhanced 1st–3rd = ย่อหน้า 4 · Charge/Air/Evasion ไม่ใส่ | ปุ่ม Effects ของโจมตีพื้นฐานยังไม่ได้เปิด → ไม่มีสถานะ Weakness Data / Data Overflow / Weakness Activation (ข้อความอธิบายอยู่ในคำอธิบายสกิล) | **ยังขาด:** สกิลสับเปลี่ยน พิเศษ อัลติเมต แพสซีฟ การชี้นำ (เห็นแค่ชื่อ Guidance of Lightning Lv.12 และ Passive Trait Lv.1 บนวงสกิล) · จอไทย · ตัวคำนวณ/Tier list จะข้ามจนกว่าสกิลครบ | **2026-12-03 ปลุกพลัง 1–5** (จอ Character Preview อังกฤษ · ขั้นล็อกหมด) Scathing Critic · No Wasting Resources · Classified Data Secured · New Body, New Life · A Choice for Myself — **ขั้น 6 ยังไม่เห็น** | effect ที่ใส่: A1 Crit +15% ตัวเอง + ATK +20% 20 วิ ให้ทีมสายฟ้า · A2 ดาเมจสายฟ้า +7% ต่อชั้น (สูงสุด 4) ให้เพื่อนสายฟ้า + ดาเมจสายฟ้าตัวเอง +25% 3 วิ · A3/A5 skillLevelBonus +2 · A5 โจมตีพื้นฐาน +6% | **ยังเป็นข้อความ:** Weakness Data ซ้อนเพิ่ม · Firewall Protocol · สกิลสนับสนุน 600% ATK · ฮีล · Weakness Activation – Spread ลด DEF/RES (A4) · Enhanced 1–3 +16% (A4) · ค่า Skill DMG Boost ของแพสซีฟ Analysis – Annihilation Data Share 40/45/55% (ยังไม่เห็นค่าฐาน) · ชื่อสถานะ Firewall Protocol / Weakness Activation – Spread ยังไม่เห็นป๊อปอัป | **2026-12-03 รอบสอง (อังกฤษ)** สกิลสับเปลี่ยน Start Hacking (**เห็นแค่ย่อหน้าท้ายของคำอธิบาย** + ตารางแปดแถว + ป๊อปอัป) · สกิลพิเศษ Short Circuit (ครบ + ตารางห้าแถว + ป๊อปอัป) · ปลุกพลัง 6 Limiter Release · สถานะ Weakness Activation – Spread / Hacking Data / Firewall Protocol (ค่า 2,800 จากป๊อปอัปสกิลพิเศษ · ป๊อปอัปสับเปลี่ยนเขียน \"a certain amount\") / Lightning Affliction | คำอธิบายสับเปลี่ยนส่วนต้นยังไม่เห็น (จอเลื่อนอยู่) · A6 ใส่ effect แค่ Crit DMG +18.6% ให้ทีมสายฟ้า · DMG vs Boss +5.6% และ Enhanced +80% ยังเป็นข้อความ | **ยังขาด:** อัลติเมต แพสซีฟ การชี้นำ · Weakness Activation / Overcharge / Data Overflow (ป๊อปอัป) · จอไทย | **2026-12-03 รอบสาม (อังกฤษ)** แพสซีฟ Analysis Protocol (เจ็ดแถว · Lv.1) + ป๊อปอัป Annihilation Mode / Data Share · การชี้นำ Enhanced Combat Protocol (Lv.12 · ดาเมจสายฟ้า +27.7% 12 วิ เมื่อใช้สับเปลี่ยน → ตัวเอง ไม่ระบุเป้าหมาย · ลดดาเมจที่ได้รับของทีมสายฟ้า 23% เก็บเป็นข้อความ) · ป๊อปอัป Weakness Activation (ลด Lightning RES 5%) | **ไม่ใส่ effect ของแพสซีฟ:** Annihilation Mode (ดาเมจโจมตีพื้นฐาน/พิเศษ/อัลติเมต +200%) และ Data Share (+32.5% ให้เพื่อนสายฟ้า) ทำงานเมื่อทีมมีเพื่อน 2 คนที่บทบาทต่างจาก Rue — ตัวคำนวณยังเช็กเงื่อนไขนี้ไม่ได้ จึงเก็บเป็นข้อความในสถานะ ไม่นับ (ตัวเลข 200% ใหญ่มาก ไม่อยากนับผิด) | **ยังขาด:** Overcharge / Data Overflow (ป๊อปอัป) · จอไทย | **2026-12-03 รอบสี่ (อังกฤษ)** อัลติเมต Void Data Mining (421.9% + ระเบิดเพิ่ม 227.2% + Lightning Affliction 5 วิ) · คำอธิบายสกิลสับเปลี่ยนครบสี่ย่อหน้า · **ครบทั้งหกช่องสกิลและหกขั้นปลุกพลัง (ภาษาอังกฤษ)** · แถว Bonus Explosion DMG นับเป็นดาเมจของรอบ (ระเบิดจริงตอนออกจาก Void)"
+  },
+  "rarity": 5
 }
