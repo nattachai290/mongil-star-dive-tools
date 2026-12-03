@@ -1,0 +1,387 @@
+{
+  "id": "rue",
+  "name": {
+    "en": "Rue"
+  },
+  "element": "lightning",
+  "role": "supporter",
+  "range": "melee",
+  "stats": {
+    "atLevel": 60,
+    "hp": 10243,
+    "atk": 1908,
+    "def": 656,
+    "critRate": 5,
+    "critDmg": 50
+  },
+  "otherStats": [
+    {
+      "kind": "buff",
+      "stat": "supportDmg",
+      "value": 12.18,
+      "unit": "percent",
+      "target": "self",
+      "trigger": "passive"
+    },
+    {
+      "kind": "buff",
+      "stat": "dmgDealt",
+      "scopes": [
+        "weaknessHit"
+      ],
+      "value": 125,
+      "unit": "percent",
+      "target": "self",
+      "trigger": "passive"
+    },
+    {
+      "kind": "buff",
+      "stat": "energyGain",
+      "value": 100,
+      "unit": "percent",
+      "target": "self",
+      "trigger": "passive"
+    },
+    {
+      "kind": "buff",
+      "stat": "stamina",
+      "value": 100,
+      "unit": "flat",
+      "target": "self",
+      "trigger": "passive"
+    },
+    {
+      "kind": "buff",
+      "stat": "supportPower",
+      "value": 1078,
+      "unit": "flat",
+      "target": "self",
+      "trigger": "passive"
+    }
+  ],
+  "awaken": [],
+  "skills": {
+    "basic": {
+      "name": {
+        "en": "Data Scraping"
+      },
+      "desc": {
+        "en": "Rue slashes with her skate blades, dealing Lightning DMG. Her 4th Hit collects Weakness Data. / When Weakness Data is at max stacks, holding the Basic Attack button will use Rue's Basic Attack's 5th Hit. / The Basic Attack's 5th Hit consumes 1 stack of Weakness Data, and Rue enters Data Overflow, inflicts Weakness Activation on nearby enemies, and then dashes forward to deal Lightning DMG. This effect does not stack with other Weakness Activation effects. / Data Overflow: Pressing Basic Attack consumes Weakness Data to perform an Enhanced Basic Attack. Weakness Data cannot be collected in this state. Even if another skill is used, or Rue dodges during an Enhanced Basic Attack, the next Basic Attack input continues to the next hit of the Enhanced Basic Attack. / Data Overflow ends when all Weakness Data is consumed by the Enhanced Basic Attack's 3rd Hit, upon switching to another teammate, or when combat ends."
+      },
+      "damageType": "lightning",
+      "effects": [],
+      "values": [
+        {
+          "label": {
+            "en": "1st Hit DMG"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            24.3,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 1
+        },
+        {
+          "label": {
+            "en": "2nd Hit DMG"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            10.2,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 1
+        },
+        {
+          "label": {
+            "en": "3rd Hit DMG"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            33.3,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 1
+        },
+        {
+          "label": {
+            "en": "4th Hit DMG"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            61.6,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 1
+        },
+        {
+          "label": {
+            "en": "5th Hit DMG"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            44.9,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 3
+        },
+        {
+          "label": {
+            "en": "Enhanced 1st Hit DMG"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            166,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 4
+        },
+        {
+          "label": {
+            "en": "Enhanced 2nd Hit DMG"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            199.2,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 4
+        },
+        {
+          "label": {
+            "en": "Enhanced 3rd Hit DMG"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            658.9,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 4
+        },
+        {
+          "label": {
+            "en": "Weakness Activation Duration"
+          },
+          "unit": "seconds",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            15,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 3
+        },
+        {
+          "label": {
+            "en": "Charge Attack DMG"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            15,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": {
+            "en": "Air Counter DMG"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            53.6,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": {
+            "en": "Evasion Counter DMG"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            204.1,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  "statuses": [],
+  "images": {
+    "portrait": "rue-portrait.webp"
+  },
+  "source": {
+    "verifiedAt": "2026-12-03",
+    "gameVersion": "unknown",
+    "by": "in-game",
+    "readIn": [
+      "en"
+    ],
+    "note": "**ตัวละครใหม่ Rue** อ่านจากจอ **Character Preview ภาษาอังกฤษ** 2026-12-03 (Info · Detailed Stats · Basic Attack Data Scraping Lv.12 สองจอเลื่อนลง) | Support (= ซัพพอร์ตเตอร์) · Lightning · Melee · เลเวล 60 | **ยังไม่รู้กี่ดาว** — ดาวบนจอ Info ขึ้นสี่ดวงแต่ไม่ใช่ความหายาก · Support DMG Boost 12.18% / Support 1,078 เป็นแบบเดียวกับตัว 5 ดาว (Jiwon / Narae) แต่ยังไม่มีใครบอก จึงไม่ใส่ rarity | ค่าพลังห้าค่าหลัก (Crit 5%/50% เป็นค่าฐาน): ATK 1,908 · DEF 656 · HP 10,243 | Detailed Stats: Support DMG Boost 12.18% · Support 1,078 · Elemental Weakness 125% · Ultimate Gauge Charge 100% · Max Stamina 100 | คำแนะนำตัวละครเป็นคำบรรยาย ไม่เก็บ | รูป portrait ตัดจากจอ Info 380x380 (x735–1115, y130–510) ขยายเป็น 400x400 | โจมตีพื้นฐาน 12 แถวตรงจอ · ห้าย่อหน้า (Data Overflow: ... ต่อกับหัวข้อ) · line: 1st–4th = ย่อหน้า 1 · 5th Hit + Weakness Activation Duration = ย่อหน้า 3 · Enhanced 1st–3rd = ย่อหน้า 4 · Charge/Air/Evasion ไม่ใส่ | ปุ่ม Effects ของโจมตีพื้นฐานยังไม่ได้เปิด → ไม่มีสถานะ Weakness Data / Data Overflow / Weakness Activation (ข้อความอธิบายอยู่ในคำอธิบายสกิล) | **ยังขาด:** สกิลสับเปลี่ยน พิเศษ อัลติเมต แพสซีฟ การชี้นำ (เห็นแค่ชื่อ Guidance of Lightning Lv.12 และ Passive Trait Lv.1 บนวงสกิล) · ปลุกพลัง 1–6 · จอไทย · ตัวคำนวณ/Tier list จะข้ามจนกว่าสกิลครบ"
+  }
+}
