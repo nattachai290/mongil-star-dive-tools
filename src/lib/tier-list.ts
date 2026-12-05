@@ -79,7 +79,7 @@ function loadout(members: [string, number][]) {
  * mad (M.A.D.): ดาเมจต่อเนื่อง Ignition 160% ATK และระเบิดเป็ดของสกิลสนับสนุน (ตัวคำนวณนับแค่การตีตรง ~ 21,000 ต่อรอบ)
  * เอาออกจากรายการนี้เมื่อตัวคำนวณรองรับแล้ว
  */
-const UNDERSTATED = new Set(["mad"]);
+const UNDERSTATED = new Set(["mad", "mabel"]);
 
 /** ข้อมูลสกิลไม่ครบ: แถวในสกิลที่ใช้ในรอบ ไม่มีค่าที่เลเวล 12 ขึ้นไป หรือกลไกหลักยังไม่ถูกนับ */
 function isIncomplete(c: Character): boolean {
