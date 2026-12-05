@@ -1,0 +1,183 @@
+{
+  "id": "reward-virtue-eliminate-evil",
+  "name": {
+    "th": "ผดุงคุณธรรม กำราบความชั่ว",
+    "en": "Reward Virtue, Eliminate Evil"
+  },
+  "stars": 5,
+  "role": "destroyer",
+  "level": 60,
+  "stats": [
+    {
+      "stat": "atk",
+      "value": 883,
+      "unit": "flat"
+    },
+    {
+      "stat": "critRate",
+      "value": 21,
+      "unit": "percent"
+    }
+  ],
+  "fusion": [
+    {
+      "artifactLevel": 1,
+      "level": 1,
+      "name": {
+        "th": "การอภัยสองหน การลงทัณฑ์ครั้งเดียว I",
+        "en": "Two Pardons, One Punishment I"
+      },
+      "desc": {
+        "th": "เมื่อตัวละคร [เดสทรอยเยอร์] ติดตั้ง จะได้รับเอฟเฟกต์ดังต่อไปนี้ / เพิ่มพลังโจมตี 10% / เมื่อได้รับเอฟเฟกต์เพิ่มดาเมจหมดฤทธิ์ จะเพิ่มดาเมจธาตุสายฟ้า 5% (ทับซ้อนสูงสุด 3, เวลาแสดงผล 3 วินาที, เมื่อทับซ้อน เวลาแสดงผลจะถูกรีเฟรช) / เมื่อทับซ้อนสูงสุด จะเพิ่มดาเมจธาตุสายฟ้าเพิ่มเติม 35% และเพิ่มดาเมจคริติคอลเพิ่มเติม 22% / รวมขั้น 3 : ได้รับเอฟเฟกต์เพิ่มดาเมจธาตุสายฟ้า 0.06% ต่อเดสทรอยเยอร์ 10 หน่วย (สูงสุด 15%) / รวมขั้น 5 : ได้รับเอฟเฟกต์เพิ่มพลังโจมตี 0.06% ต่อเดสทรอยเยอร์ 10 หน่วย (สูงสุด 15%)",
+        "en": "When equipped by a [Destroyer] character, grants the following effect. / Increases ATK by 10%. / Lightning DMG increases by 5% upon gaining Neutralization DMG Boost. (Max Stacks: 3, Duration: 3s, New stacks reset the duration) / At max stacks, Lightning DMG increases by 35% and Crit DMG increases by an additional 22%. / Fusion Level 3: Gains 0.06% Lightning DMG Boost for every 10 points of Destroyer proficiency. (Max: 15%) / Fusion Level 5: Gains 0.06% ATK Boost for every 10 points of Destroyer proficiency. (Max: 15%)"
+      },
+      "effects": [
+        {
+          "kind": "buff",
+          "target": "self",
+          "trigger": "passive",
+          "stat": "atk",
+          "value": 10,
+          "unit": "percent"
+        },
+        {
+          "kind": "buff",
+          "target": "self",
+          "trigger": "passive",
+          "stat": "dmgDealt",
+          "damageType": "lightning",
+          "value": 5,
+          "unit": "percent",
+          "durationSec": 3,
+          "maxStacks": 3,
+          "condition": {
+            "requiresStatBuff": "neutralizationDmg",
+            "note": {
+              "th": "เมื่อได้รับเอฟเฟกต์เพิ่มดาเมจหมดฤทธิ์ · ต่อ 1 ชั้น ทับซ้อนสูงสุด 3 เวลาแสดงผลรีเฟรชเมื่อทับซ้อน",
+              "en": "upon gaining Neutralization DMG Boost"
+            }
+          }
+        },
+        {
+          "kind": "buff",
+          "target": "self",
+          "trigger": "passive",
+          "stat": "dmgDealt",
+          "damageType": "lightning",
+          "value": 35,
+          "unit": "percent",
+          "durationSec": 3,
+          "condition": {
+            "requiresStatBuff": "neutralizationDmg",
+            "note": {
+              "th": "เมื่อทับซ้อนสูงสุด (3 ชั้น)",
+              "en": "upon gaining Neutralization DMG Boost"
+            }
+          }
+        },
+        {
+          "kind": "buff",
+          "target": "self",
+          "trigger": "passive",
+          "stat": "critDmg",
+          "value": 22,
+          "unit": "percent",
+          "durationSec": 3,
+          "condition": {
+            "requiresStatBuff": "neutralizationDmg",
+            "note": {
+              "th": "เมื่อทับซ้อนสูงสุด (3 ชั้น)",
+              "en": "upon gaining Neutralization DMG Boost"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "artifactLevel": 60,
+      "level": 5,
+      "name": {
+        "th": "การอภัยสองหน การลงทัณฑ์ครั้งเดียว V",
+        "en": "Two Pardons, One Punishment V"
+      },
+      "desc": {
+        "th": "เมื่อตัวละคร [เดสทรอยเยอร์] ติดตั้ง จะได้รับเอฟเฟกต์ดังต่อไปนี้ / เพิ่มพลังโจมตี 10% / เมื่อได้รับเอฟเฟกต์เพิ่มดาเมจหมดฤทธิ์ จะเพิ่มดาเมจธาตุสายฟ้า 10% (ทับซ้อนสูงสุด 3, เวลาแสดงผล 3 วินาที, เมื่อทับซ้อน เวลาแสดงผลจะถูกรีเฟรช) / เมื่อทับซ้อนสูงสุด จะเพิ่มดาเมจธาตุสายฟ้าเพิ่มเติม 70% และเพิ่มดาเมจคริติคอลเพิ่มเติม 44% / รวมขั้น 3 : ได้รับเอฟเฟกต์เพิ่มดาเมจธาตุสายฟ้า 0.06% ต่อเดสทรอยเยอร์ 10 หน่วย (สูงสุด 15%) / รวมขั้น 5 : ได้รับเอฟเฟกต์เพิ่มพลังโจมตี 0.06% ต่อเดสทรอยเยอร์ 10 หน่วย (สูงสุด 15%)",
+        "en": "When equipped by a [Destroyer] character, grants the following effect. / Increases ATK by 10%. / Lightning DMG increases by 10% upon gaining Neutralization DMG Boost. (Max Stacks: 3, Duration: 3s, New stacks reset the duration) / At max stacks, Lightning DMG increases by 70% and Crit DMG increases by an additional 44%. / Fusion Level 3: Gains 0.06% Lightning DMG Boost for every 10 points of Destroyer proficiency. (Max: 15%) / Fusion Level 5: Gains 0.06% ATK Boost for every 10 points of Destroyer proficiency. (Max: 15%)"
+      },
+      "effects": [
+        {
+          "kind": "buff",
+          "target": "self",
+          "trigger": "passive",
+          "stat": "atk",
+          "value": 10,
+          "unit": "percent"
+        },
+        {
+          "kind": "buff",
+          "target": "self",
+          "trigger": "passive",
+          "stat": "dmgDealt",
+          "damageType": "lightning",
+          "value": 10,
+          "unit": "percent",
+          "durationSec": 3,
+          "maxStacks": 3,
+          "condition": {
+            "requiresStatBuff": "neutralizationDmg",
+            "note": {
+              "th": "เมื่อได้รับเอฟเฟกต์เพิ่มดาเมจหมดฤทธิ์ · ต่อ 1 ชั้น ทับซ้อนสูงสุด 3 เวลาแสดงผลรีเฟรชเมื่อทับซ้อน",
+              "en": "upon gaining Neutralization DMG Boost"
+            }
+          }
+        },
+        {
+          "kind": "buff",
+          "target": "self",
+          "trigger": "passive",
+          "stat": "dmgDealt",
+          "damageType": "lightning",
+          "value": 70,
+          "unit": "percent",
+          "durationSec": 3,
+          "condition": {
+            "requiresStatBuff": "neutralizationDmg",
+            "note": {
+              "th": "เมื่อทับซ้อนสูงสุด (3 ชั้น)",
+              "en": "upon gaining Neutralization DMG Boost"
+            }
+          }
+        },
+        {
+          "kind": "buff",
+          "target": "self",
+          "trigger": "passive",
+          "stat": "critDmg",
+          "value": 44,
+          "unit": "percent",
+          "durationSec": 3,
+          "condition": {
+            "requiresStatBuff": "neutralizationDmg",
+            "note": {
+              "th": "เมื่อทับซ้อนสูงสุด (3 ชั้น)",
+              "en": "upon gaining Neutralization DMG Boost"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "images": {
+    "icon": "reward-virtue-eliminate-evil-icon.webp"
+  },
+  "source": {
+    "verifiedAt": "2026-12-05",
+    "gameVersion": "unknown",
+    "by": "in-game",
+    "readIn": [
+      "th",
+      "en"
+    ],
+    "note": "**อาร์ติแฟกต์ใหม่** จอพรีวิวอาร์ติแฟกต์ไทย 2026-12-05 สามจอ (Lv.01 รวมขั้น 1 · Lv.60 รวมขั้น 5 ส่วนต้น/ท้าย) | เดสทรอยเยอร์ · 5 ดาว (เพชร 5 เม็ด) · Lv.60 ATK 883 · Crit Rate 21% | Fusion 1 กับ 5 ตามกติกา 5 ดาว · คำพูดตัวเอียงของโครเปี่ยนเป็นคำบรรยาย ไม่เก็บ | id เดิม pardon-twice-punish-once (ผมแปลเอง) เปลี่ยนเป็น reward-virtue-eliminate-evil ตามชื่อบนจออังกฤษ ไอคอนตัดจากจอ Lv.60 | ชื่อไทยบนจอแตกบรรทัดกลางชื่อ (\"ผดุงคุณธรรม กำราบ / ความชั่ว\") ต่อเป็นชื่อเดียว | **effect:** ATK +10% · ดาเมจสายฟ้า +5%/10% ต่อชั้น (สูงสุด 3 ชั้น 3 วิ) ต้องได้เอฟเฟกต์เพิ่มดาเมจหมดฤทธิ์ (requiresStatBuff neutralizationDmg) · เมื่อครบ 3 ชั้น ดาเมจสายฟ้าเพิ่ม +35%/70% และ Crit DMG +22%/44% (ตัวคำนวณนับชั้นเดียว และไม่เช็กว่าครบชั้น) · รวมขั้น 3/5 เก็บเป็นข้อความ | **2026-12-05 จออังกฤษ** ชื่อ Reward Virtue, Eliminate Evil · Fusion Two Pardons, One Punishment I / V · ตัวเลขทุกค่าตรงจอไทย (ATK 10% · ดาเมจสายฟ้า 5%/10% · ครบชั้น 35%/70% · Crit DMG 22%/44% · ATK 883 · Crit Rate 21%) · **เป็นชื่อเดียวกับสถานะของปลุก 1 ของเมเบล (Reward Virtue, Eliminate Evil)** — อาร์ติแฟกต์คู่เมเบลแน่นอน · คำพูดตัวเอียง \"All that is needed to judge evil is a standard…\" – Archbishop Cropian เป็นคำบรรยาย ไม่เก็บ"
+  }
+}
