@@ -7,8 +7,8 @@
 import { buildLoadout, character, food, linkChain, monsterling, skill } from "../src/lib/schema/entities";
 import { computeDamage, proficiencyToPercent, sumBuffs } from "../src/lib/formula";
 import { awakenGroups, canRecastSpecial, receivedEffects, statSheet, teamDamage, unusableReason } from "../src/lib/team-damage";
-import { CHARACTERS, LINK_CHAINS, characterById } from "../src/lib/data";
-import { tierList } from "../src/lib/tier-list";
+import { LINK_CHAINS, characterById } from "../src/lib/data";
+import { tierList, rankedCharacters } from "../src/lib/tier-list";
 import { chainAppears, chainEffects } from "../src/lib/link-chain-effects";
 import { LINK_CHAIN_LIST_IS_COMPLETE, linkableBadge, linkableIds, linkableOf } from "../src/lib/linkable";
 import type { Effect } from "../src/lib/schema/common";
@@ -456,7 +456,13 @@ check("yes แปะป้ายสองภาษา", linkableBadge("yes")?.th
 // ---------- Tier list ----------
 {
   const list = tierList();
-  check("Tier list มีตัวละครครบทุกตัว", list.length === CHARACTERS.length, `${list.length} / ${CHARACTERS.length}`);
+  // ตัวที่ยังคิดคะแนนไม่ได้ (สกิลไม่ครบสี่ช่อง หรือสายดาเมจที่ตัวคำนวณหาแถวดาเมจได้ไม่ครบสี่ท่า) ไม่เข้าอันดับ — ครบเมื่อไหร่ค่อยเข้าเอง
+  const ranked = rankedCharacters();
+  check("Tier list มีตัวที่คิดคะแนนได้ทุกตัว", list.length === ranked.length, `${list.length} / ${ranked.length}`);
+  check(
+    "Tier list ไม่มีตัวสายดาเมจที่ได้แถวดาเมจไม่ครบสี่ท่า",
+    ranked.every((c) => c.role === "supporter" || teamDamage(buildLoadout.parse({ awaken: 0, members: [{ characterId: c.id, awaken: 0 }] })).members[0].skills.length === 4),
+  );
   const covers = list.every((e) => e.ranges[0].from === 0 && e.ranges.at(-1)!.to === 6 && e.ranges.every((r, i) => i === 0 || r.from === e.ranges[i - 1].to + 1));
   check("ช่วงปลุกพลังต่อกันครบ 0–6 ทุกตัว", covers);
   const merged = list.every((e) => e.ranges.every((r, i) => i === 0 || r.tier !== e.ranges[i - 1].tier));

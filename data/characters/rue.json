@@ -1,0 +1,1308 @@
+{
+  "id": "rue",
+  "name": {
+    "en": "Rue",
+    "th": "ลู"
+  },
+  "element": "lightning",
+  "role": "supporter",
+  "range": "melee",
+  "stats": {
+    "atLevel": 60,
+    "hp": 10243,
+    "atk": 1908,
+    "def": 656,
+    "critRate": 5,
+    "critDmg": 50
+  },
+  "otherStats": [
+    {
+      "kind": "buff",
+      "stat": "supportDmg",
+      "value": 12.18,
+      "unit": "percent",
+      "target": "self",
+      "trigger": "passive"
+    },
+    {
+      "kind": "buff",
+      "stat": "dmgDealt",
+      "scopes": [
+        "weaknessHit"
+      ],
+      "value": 125,
+      "unit": "percent",
+      "target": "self",
+      "trigger": "passive"
+    },
+    {
+      "kind": "buff",
+      "stat": "energyGain",
+      "value": 100,
+      "unit": "percent",
+      "target": "self",
+      "trigger": "passive"
+    },
+    {
+      "kind": "buff",
+      "stat": "stamina",
+      "value": 100,
+      "unit": "flat",
+      "target": "self",
+      "trigger": "passive"
+    },
+    {
+      "kind": "buff",
+      "stat": "supportPower",
+      "value": 1078,
+      "unit": "flat",
+      "target": "self",
+      "trigger": "passive"
+    }
+  ],
+  "awaken": [
+    {
+      "stage": 1,
+      "name": {
+        "en": "Scathing Critic",
+        "th": "นักวิจารณ์ปากจัด"
+      },
+      "desc": {
+        "en": "Rue's Crit Rate increases by 15%, and the Weakness Data collected when using her Special Skill changes to 3 stacks. / Using Rue's Special Skill grants Lightning teammates an ATK Boost of 20% for 20s, and Firewall Protocol is now also granted to Lightning teammates. / The Passive Trait Analysis – Annihilation Data Share is enhanced, changing its Skill DMG Boost to 40%.",
+        "th": "เพิ่มอัตราคริติคอล 15%, และเมื่อใช้สกิลพิเศษ จะเปลี่ยนจำนวนทับซ้อนของข้อมูลจุดอ่อนที่รวบรวมเป็น 3 / เมื่อใช้สกิลพิเศษ จะมอบเอฟเฟกต์เพิ่มพลังโจมตี 20% ให้กับสมาชิกทีมธาตุสายฟ้า นาน 20 วินาที และปรับให้มอบเอฟเฟกต์โพรโทคอลไฟร์วอลล์ให้กับสมาชิกทีมธาตุสายฟ้าด้วยเช่นกัน / เสริมพลังเอฟเฟกต์วิเคราะห์ – แชร์ข้อมูลทำลายล้างของแพสซีฟ โดยค่าเพิ่มดาเมจสกิลจะเปลี่ยนเป็น 40%"
+      },
+      "effects": [
+        {
+          "kind": "buff",
+          "stat": "critRate",
+          "value": 15,
+          "unit": "percent",
+          "target": "self",
+          "trigger": "passive"
+        },
+        {
+          "kind": "buff",
+          "stat": "atk",
+          "value": 20,
+          "unit": "percent",
+          "target": "team",
+          "trigger": "onSpecialSkill",
+          "durationSec": 20,
+          "condition": {
+            "teammateElement": "lightning",
+            "selfMet": true,
+            "note": {
+              "en": "Using Rue's Special Skill · Lightning teammates"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "stage": 2,
+      "name": {
+        "en": "No Wasting Resources",
+        "th": "ห้ามสิ้นเปลืองทรัพยากร"
+      },
+      "desc": {
+        "en": "When Weakness Data is consumed by the Tag-out Skill, each stack consumed grants Lightning teammates other than Rue a Lightning DMG Boost of 7% for 15s. (Max Stacks: 4, New stacks reset the duration) / When Weakness Data is consumed by the Basic Attack's 5th Hit or an Enhanced Basic Attack, Rue's Lightning DMG increases by 25% for 3s. / When another teammate uses a Special Skill while Rue is not being controlled, Rue triggers her Support Skill and attacks twice, each attack dealing Lightning DMG equal to 600% of Rue's ATK and inflicting Lightning Affliction for 5s, and she restores Lightning teammates' HP by 15% of her ATK. Rue's Support Skill can trigger only once every 6s. / Rue's Passive Trait Analysis – Annihilation Data Share is enhanced, changing its Skill DMG Boost to 45%.",
+        "th": "เมื่อใช้สกิลล่าถอยเพื่อใช้ข้อมูลจุดอ่อน จะมอบเอฟเฟกต์เพิ่มดาเมจธาตุสายฟ้า 7% นาน 15 วินาทีให้กับสมาชิกทีมธาตุสายฟ้ายกเว้นตนเอง โดยเพิ่มตามจำนวนทับซ้อนของข้อมูลจุดอ่อนที่ใช้ไป (ทับซ้อนสูงสุด 4, เมื่อทับซ้อน เวลาแสดงผลจะถูกรีเฟรช) / เมื่อใช้ข้อมูลจุดอ่อนด้วยโจมตีพื้นฐานขั้น 5 หรือโจมตีพื้นฐานเสริมพลัง จะเพิ่มดาเมจธาตุสายฟ้าของตนเอง 25% นาน 3 วินาที / เมื่อใช้สกิลพิเศษของสมาชิกทีมคนอื่นในขณะที่ไม่ได้ควบคุมลู สกิลสนับสนุนจะทำงาน โดยจะโจมตี 2 ครั้ง แต่ละครั้งจะสร้างดาเมจธาตุสายฟ้า 600% ของพลังโจมตีของลู และมอบเอฟเฟกต์อ่อนแอต่อสายฟ้า นาน 5 วินาที พร้อมฟื้นฟูพลังชีวิตของสมาชิกทีมธาตุสายฟ้า 15% ของพลังโจมตีของลู สกิลสนับสนุนจะทำงานได้เพียง 1 ครั้ง ทุก 6 วินาที / เสริมพลังเอฟเฟกต์วิเคราะห์ – แชร์ข้อมูลทำลายล้างของแพสซีฟ โดยค่าเพิ่มดาเมจสกิลจะเปลี่ยนเป็น 45%"
+      },
+      "effects": [
+        {
+          "kind": "buff",
+          "stat": "dmgDealt",
+          "damageType": "lightning",
+          "value": 7,
+          "unit": "percent",
+          "target": "team",
+          "trigger": "onTagOutSkill",
+          "durationSec": 15,
+          "maxStacks": 4,
+          "condition": {
+            "teammateElement": "lightning",
+            "teammatesOnly": true,
+            "selfMet": true,
+            "note": {
+              "en": "Weakness Data consumed by the Tag-out Skill · per stack consumed (value per stack) · teammates other than Rue"
+            }
+          }
+        },
+        {
+          "kind": "buff",
+          "stat": "dmgDealt",
+          "damageType": "lightning",
+          "value": 25,
+          "unit": "percent",
+          "target": "self",
+          "trigger": "onBasicAttack",
+          "durationSec": 3,
+          "condition": {
+            "selfMet": true,
+            "note": {
+              "en": "Weakness Data consumed by the Basic Attack's 5th Hit or an Enhanced Basic Attack"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "stage": 3,
+      "name": {
+        "en": "Classified Data Secured",
+        "th": "รวบรวมข้อมูลลับ"
+      },
+      "desc": {
+        "en": "The skill levels of the Basic Attack, Switch Skill, Special Skill, and Ultimate Skill increase by 2. / Special Skill's cooldown decreases by 4.5%.",
+        "th": "เพิ่มเลเวลสกิลของโจมตีพื้นฐาน สกิลสับเปลี่ยน สกิลพิเศษ และสกิลอัลติเมตขึ้น 2 เลเวล / ลดคูลดาวน์สกิลพิเศษ 4.5%"
+      },
+      "effects": [],
+      "skillLevelBonus": 2
+    },
+    {
+      "stage": 4,
+      "name": {
+        "en": "New Body, New Life",
+        "th": "ร่างใหม่ ชีวิตใหม่"
+      },
+      "desc": {
+        "en": "Weakness Activation – Spread is enhanced, additionally inflicting a DEF Reduction of 1.1% per stack. Its max stacks changes to 8, its duration increases to 25s, and each stack of Weakness Data applies 2 stacks of Weakness Activation – Spread. / The Weakness Activation applied by the Basic Attack's 5th Hit is enhanced, now inflicting a Lightning RES Reduction of 16.9% and a DEF Reduction of 8.5%, and its duration increases to 25s. Also, the total DMG of the 1st, 2nd, and 3rd Hits of the Enhanced Basic Attack each increases by 16%. / The Passive Trait Analysis – Annihilation Data Share is enhanced, changing its Skill DMG Boost to 55%.",
+        "th": "เสริมพลังเอฟเฟกต์เปิดใช้งานจุดอ่อน – แพร่กระจาย โดยจะมอบเอฟเฟกต์ลดพลังป้องกัน 1.1% เพิ่มเติมต่อทับซ้อน อีกทั้งจำนวนทับซ้อนสูงสุดจะเปลี่ยนเป็น 8 และเพิ่มเวลาแสดงผลเป็น 25 วินาที รวมถึงปรับใช้เอฟเฟกต์เปิดใช้งานจุดอ่อน – แพร่กระจายทับซ้อน 2 ต่อ ข้อมูลจุดอ่อนทุกทับซ้อน 1 / เสริมพลังเอฟเฟกต์เปิดใช้งานจุดอ่อนที่ได้รับจากโจมตีพื้นฐานขั้น 5 โดยปรับให้มอบเอฟเฟกต์ลดต้านทานธาตุสายฟ้า 16.9%, ลดพลังป้องกัน 8.5% และเพิ่มเวลาแสดงผลเป็น 25 วินาที อีกทั้งปริมาณดาเมจรวมของโจมตีพื้นฐานเสริมพลังขั้น 1, ขั้น 2, ขั้น 3 จะเพิ่มขึ้นเพิ่มเติมขั้นละ 16% / เสริมพลังเอฟเฟกต์วิเคราะห์ – แชร์ข้อมูลทำลายล้างของแพสซีฟ โดยค่าเพิ่มดาเมจสกิลจะเปลี่ยนเป็น 55%"
+      },
+      "effects": []
+    },
+    {
+      "stage": 5,
+      "name": {
+        "en": "A Choice for Myself",
+        "th": "ทางเลือกเพื่อตัวฉันเอง"
+      },
+      "desc": {
+        "en": "The skill levels of the Basic Attack, Switch Skill, Special Skill, and Ultimate Skill increase by 2. / Increases Basic Attack DMG by 6%.",
+        "th": "เพิ่มเลเวลสกิลของโจมตีพื้นฐาน สกิลสับเปลี่ยน สกิลพิเศษ และสกิลอัลติเมตขึ้น 2 เลเวล / เพิ่มดาเมจโจมตีพื้นฐาน 6%"
+      },
+      "effects": [
+        {
+          "kind": "buff",
+          "stat": "dmgDealt",
+          "scopes": [
+            "basicAttack"
+          ],
+          "value": 6,
+          "unit": "percent",
+          "target": "self",
+          "trigger": "passive"
+        }
+      ],
+      "skillLevelBonus": 2
+    },
+    {
+      "stage": 6,
+      "name": {
+        "en": "Limiter Release",
+        "th": "ปลดลิมิต"
+      },
+      "desc": {
+        "en": "Using the Tag-out Skill or entering Data Overflow grants Lightning teammates a Crit DMG Boost of 18.6% and a DMG Boost Against Boss Enemies of 5.6% for 15s. / The total DMG of the 1st, 2nd, and 3rd Hits of the Enhanced Basic Attack each further increases by 80%, and the 2nd Hit of the Enhanced Basic Attack grants Overcharge. If the 3rd Hit of the Enhanced Basic Attack is used while Overcharge is active, Overcharge is consumed instead of Weakness Data, and Data Overflow does not end. / The Passive Trait Analysis – Annihilation Data Share is enhanced, changing its Skill DMG Boost to 95%.",
+        "th": "เมื่อใช้สกิลล่าถอย หรือเข้าสู่สถานะข้อมูลโอเวอร์โฟลว์ จะมอบเอฟเฟกต์เพิ่มดาเมจคริติคอล 18.6% และเพิ่มดาเมจมอนสเตอร์บอส 5.6% ให้กับสมาชิกทีมธาตุสายฟ้า นาน 15 วินาที / ปริมาณดาเมจรวมของโจมตีพื้นฐานเสริมพลังขั้น 1, ขั้น 2, ขั้น 3 จะเพิ่มขึ้นเพิ่มเติมขั้นละ 80% และเมื่อใช้โจมตีพื้นฐานเสริมพลังขั้น 2 จะได้รับเอฟเฟกต์โอเวอร์ชาร์จ และเมื่อใช้โจมตีพื้นฐานเสริมพลังขั้น 3 ในขณะที่มีเอฟเฟกต์ดังกล่าว จะใช้เอฟเฟกต์โอเวอร์ชาร์จแทนข้อมูลจุดอ่อน และสถานะข้อมูลโอเวอร์โฟลว์จะไม่สิ้นสุดลง / เสริมพลังเอฟเฟกต์วิเคราะห์ – แชร์ข้อมูลทำลายล้างของแพสซีฟ โดยค่าเพิ่มดาเมจสกิลจะเปลี่ยนเป็น 95%"
+      },
+      "effects": [
+        {
+          "kind": "buff",
+          "stat": "critDmg",
+          "value": 18.6,
+          "unit": "percent",
+          "target": "team",
+          "trigger": "onTagOutSkill",
+          "durationSec": 15,
+          "condition": {
+            "teammateElement": "lightning",
+            "teammatesOnly": true,
+            "selfMet": true,
+            "note": {
+              "en": "Tag-out Skill or entering Data Overflow · Lightning teammates"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "skills": {
+    "basic": {
+      "name": {
+        "en": "Data Scraping",
+        "th": "ดาต้า สแครปปิง"
+      },
+      "desc": {
+        "en": "Rue slashes with her skate blades, dealing Lightning DMG. Her 4th Hit collects Weakness Data. / When Weakness Data is at max stacks, holding the Basic Attack button will use Rue's Basic Attack's 5th Hit. / The Basic Attack's 5th Hit consumes 1 stack of Weakness Data, and Rue enters Data Overflow, inflicts Weakness Activation on nearby enemies, and then dashes forward to deal Lightning DMG. This effect does not stack with other Weakness Activation effects. / Data Overflow: Pressing Basic Attack consumes Weakness Data to perform an Enhanced Basic Attack. Weakness Data cannot be collected in this state. Even if another skill is used, or Rue dodges during an Enhanced Basic Attack, the next Basic Attack input continues to the next hit of the Enhanced Basic Attack. / Data Overflow ends when all Weakness Data is consumed by the Enhanced Basic Attack's 3rd Hit, upon switching to another teammate, or when combat ends.",
+        "th": "ตวัดฟันด้วยใบมีดสเก็ต สร้างดาเมจธาตุสายฟ้า เมื่อใช้การโจมตีขั้น 4 จะรวบรวมข้อมูลจุดอ่อน / เมื่อกดค้างโจมตีพื้นฐานในขณะที่ข้อมูลจุดอ่อนทับซ้อนสูงสุด จะสามารถใช้โจมตีพื้นฐานขั้น 5 ได้ / เมื่อใช้โจมตีพื้นฐานขั้น 5 จะใช้ข้อมูลจุดอ่อนทับซ้อน 1 เพื่อเข้าสู่สถานะข้อมูลโอเวอร์โฟลว์ และมอบเอฟเฟกต์เปิดใช้งานจุดอ่อนแก่ศัตรูรอบข้าง จากนั้นจะพุ่งชาร์จเข้าใส่ สร้างดาเมจธาตุสายฟ้า ซึ่งเอฟเฟกต์นี้ไม่สามารถซ้อนทับกับเอฟเฟกต์เปิดใช้งานจุดอ่อนประเภทอื่นได้ / ข้อมูลโอเวอร์โฟลว์: เมื่อกดค้างโจมตีพื้นฐาน จะใช้ข้อมูลจุดอ่อนเพื่อใช้โจมตีพื้นฐานเสริมพลัง โดยในระหว่างสถานะดังกล่าวจะไม่สามารถรวบรวมข้อมูลจุดอ่อนได้ หากใช้สกิลอื่นหรือหลบในระหว่างโจมตีพื้นฐานเสริมพลัง เมื่อกดค้างโจมตีพื้นฐานหลังจากนั้นอีกครั้ง จะคอมโบต่อไปยังโจมตีพื้นฐานเสริมพลังขั้นถัดไป / สถานะโอเวอร์โฟลว์จะสิ้นสุดลง เมื่อใช้ข้อมูลจุดอ่อนจนหมดด้วยโจมตีพื้นฐานเสริมพลังขั้น 3 หรือเมื่อเปลี่ยนเป็นสมาชิกทีมคนอื่น หรือเมื่อสิ้นสุดสถานะต่อสู้"
+      },
+      "damageType": "lightning",
+      "effects": [],
+      "values": [
+        {
+          "label": {
+            "en": "1st Hit DMG",
+            "th": "ดาเมจโจมตี ขั้น 1"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            24.3,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 1
+        },
+        {
+          "label": {
+            "en": "2nd Hit DMG",
+            "th": "ดาเมจโจมตี ขั้น 2"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            10.2,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 1
+        },
+        {
+          "label": {
+            "en": "3rd Hit DMG",
+            "th": "ดาเมจโจมตี ขั้น 3"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            33.3,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 1
+        },
+        {
+          "label": {
+            "en": "4th Hit DMG",
+            "th": "ดาเมจโจมตี ขั้น 4"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            61.6,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 1
+        },
+        {
+          "label": {
+            "en": "5th Hit DMG",
+            "th": "ดาเมจโจมตี ขั้น 5"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            44.9,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 3
+        },
+        {
+          "label": {
+            "en": "Enhanced 1st Hit DMG",
+            "th": "ดาเมจโจมตีเสริมพลัง ขั้น 1"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            166,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 4
+        },
+        {
+          "label": {
+            "en": "Enhanced 2nd Hit DMG",
+            "th": "ดาเมจโจมตี ขั้น 2 เสริมพลัง"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            199.2,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 4
+        },
+        {
+          "label": {
+            "en": "Enhanced 3rd Hit DMG",
+            "th": "ดาเมจโจมตี ขั้น 3 เสริมพลัง"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            658.9,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 4
+        },
+        {
+          "label": {
+            "en": "Weakness Activation Duration",
+            "th": "เวลาแสดงผลเอฟเฟกต์เปิดใช้งานจุดอ่อน"
+          },
+          "unit": "seconds",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            15,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 3
+        },
+        {
+          "label": {
+            "en": "Charge Attack DMG",
+            "th": "ดาเมจโจมตีพุ่งใส่"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            15,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": {
+            "en": "Air Counter DMG",
+            "th": "ดาเมจโจมตีฉับพลัน"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            53.6,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": {
+            "en": "Evasion Counter DMG",
+            "th": "ดาเมจหลบหลีกโต้กลับ"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            204.1,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    "switch": {
+      "name": {
+        "en": "Start Hacking",
+        "th": "เริ่มแฮก"
+      },
+      "desc": {
+        "en": "Rue appears near an enemy and dashes in for a downward strike, then an upward strike, dealing Lightning DMG and collecting Weakness Data. / [Tag-out Skill] When switching to another teammate with at least 1 stack of Weakness Data and while not in Data Overflow, Rue uses her Tag-out Skill, dealing Lightning DMG and inflicting Lightning Affliction. / The Tag-out Skill consumes all held Weakness Data and inflicts Weakness Activation – Spread on nearby enemies, with as many stacks as were consumed. This effect does not stack with other Weakness Activation effects. Enemies with 4 or more stacks take additional Lightning DMG. / It also grants Hacking Data to Lightning teammates other than Rue. If Weakness Data was at max stacks, those teammates also gain Firewall Protocol. The values of the granted Firewall Protocol are the same as those of her Special Skill.",
+        "th": "ปรากฏตัวใกล้ศัตรู จากนั้นพุ่งใส่ศัตรูและฟาดลงก่อนจะตวัดฟันขึ้น สร้างดาเมจธาตุสายฟ้า และรวบรวมข้อมูลจุดอ่อน / [สกิลล่าถอย] เมื่อเปลี่ยนเป็นสมาชิกทีมคนอื่นในขณะที่มีข้อมูลจุดอ่อนทับซ้อน 1 ขึ้นไป และไม่ได้อยู่ในสถานะข้อมูลโอเวอร์โฟลว์ จะใช้สกิลล่าถอย สร้างดาเมจธาตุสายฟ้าแก่ศัตรู และมอบเอฟเฟกต์อ่อนแอต่อสายฟ้า / เมื่อใช้สกิลล่าถอย จะใช้ข้อมูลจุดอ่อนที่มีเพื่อมอบเอฟเฟกต์เปิดใช้งานจุดอ่อน – แพร่กระจายแก่ศัตรูรอบข้าง โดยจำนวนทับซ้อนของเอฟเฟกต์ที่มอบให้จะเท่ากับจำนวนทับซ้อนของข้อมูลจุดอ่อนที่ใช้ไป ซึ่งเอฟเฟกต์นี้ไม่สามารถซ้อนทับกับเอฟเฟกต์เปิดใช้งานจุดอ่อนประเภทอื่นได้ ศัตรูที่ติดเอฟเฟกต์ดังกล่าวทับซ้อน 4 ขึ้นไป จะได้รับดาเมจธาตุสายฟ้าเพิ่มเติม / อีกทั้งมอบเอฟเฟกต์ข้อมูลแฮกให้กับสมาชิกทีมธาตุสายฟ้ายกเว้นตนเอง และหากข้อมูลจุดอ่อนที่มีทับซ้อนสูงสุด จะมอบเอฟเฟกต์โพรโทคอลไฟร์วอลล์ให้กับสมาชิกทีมดังกล่าวเพิ่มเติมด้วย โดยค่าของเอฟเฟกต์โพรโทคอลไฟร์วอลล์ที่มอบให้จะเท่ากับค่าเอฟเฟกต์ของสกิลพิเศษ"
+      },
+      "damageType": "lightning",
+      "effects": [],
+      "values": [
+        {
+          "label": {
+            "en": "Switch Skill DMG",
+            "th": "ดาเมจสกิลสับเปลี่ยน"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            112.2,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": {
+            "en": "Tag-out Skill DMG",
+            "th": "ดาเมจสกิลล่าถอย"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            8,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": {
+            "en": "Bonus DMG to enemies with 4+ Weakness Activation – Spread Stacks",
+            "th": "ดาเมจเพิ่มเติมแก่ศัตรูที่ติดเปิดใช้งานจุดอ่อน – แพร่กระจายทับซ้อน 4 ขึ้นไป"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            72.7,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": {
+            "en": "Lightning Affliction Duration",
+            "th": "เวลาแสดงผลเอฟเฟกต์อ่อนแอต่อสายฟ้า"
+          },
+          "unit": "seconds",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            5,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": {
+            "en": "Weakness Activation – Spread Duration",
+            "th": "เวลาแสดงผลเอฟเฟกต์เปิดใช้งานจุดอ่อน – แพร่กระจาย"
+          },
+          "unit": "seconds",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            15,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": {
+            "en": "Hacking Data Duration",
+            "th": "เวลาแสดงผลเอฟเฟกต์ข้อมูลแฮก"
+          },
+          "unit": "seconds",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            20,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": {
+            "en": "Hacking Data's Lightning DMG Boost",
+            "th": "เพิ่มดาเมจธาตุสายฟ้าของเอฟเฟกต์ข้อมูลแฮก"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            18.2,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": {
+            "en": "Hacking Data: Crit DMG Boost per 1% Crit Rate",
+            "th": "เพิ่มดาเมจคริติคอลต่ออัตราคริติคอลทุก 1% ของเอฟเฟกต์ข้อมูลแฮก"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            0.38,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    "special": {
+      "name": {
+        "en": "Short Circuit",
+        "th": "ชอร์ตเซอร์กิต"
+      },
+      "desc": {
+        "en": "Rue slashes repeatedly with her skate blades in midair, dealing Lightning DMG and collecting Weakness Data. / Using this skill grants Firewall Protocol. Firewall Protocol's Shield HP further increases by a portion of Rue's Crit Rate.",
+        "th": "ตวัดฟันด้วยใบมีดสเก็ตอย่างต่อเนื่องกลางอากาศ สร้างดาเมจธาตุสายฟ้า และรวบรวมข้อมูลจุดอ่อน / เมื่อใช้สกิล จะได้รับเอฟเฟกต์โพรโทคอลไฟร์วอลล์ โดยพลังชีวิตม่านป้องกันของเอฟเฟกต์โพรโทคอลไฟร์วอลล์ที่ได้รับ จะเพิ่มขึ้นเพิ่มเติมตามอัตราที่กำหนดของอัตราคริติคอลของลู"
+      },
+      "damageType": "lightning",
+      "effects": [],
+      "values": [
+        {
+          "label": {
+            "en": "DMG",
+            "th": "ดาเมจ"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            191.6,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 1
+        },
+        {
+          "label": {
+            "en": "Firewall Protocol Shield Base HP",
+            "th": "พลังชีวิตพื้นฐานม่านป้องกันของโพรโทคอลไฟร์วอลล์"
+          },
+          "unit": "flat",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            2800,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 2
+        },
+        {
+          "label": {
+            "en": "Firewall Protocol Duration",
+            "th": "เวลาแสดงผลเอฟเฟกต์โพรโทคอลไฟร์วอลล์"
+          },
+          "unit": "seconds",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            15,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 2
+        },
+        {
+          "label": {
+            "en": "Firewall Protocol Bonus HP per 1% Crit Rate",
+            "th": "พลังชีวิตเพิ่มเติมของโพรโทคอลไฟร์วอลล์ต่ออัตราคริติคอลทุก 1%"
+          },
+          "unit": "flat",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            100,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 2
+        },
+        {
+          "label": {
+            "en": "Cooldown",
+            "th": "คูลดาวน์"
+          },
+          "unit": "seconds",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            10.5,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    "passive": {
+      "name": {
+        "en": "Analysis Protocol",
+        "th": "โพรโทคอลวิเคราะห์"
+      },
+      "desc": {
+        "en": "When the team includes 2 or more teammates of a different role from Rue, she gains Analysis – Annihilation Mode and grants Analysis – Annihilation Data Share to Lightning teammates other than herself. / Certain attacks identify enemy weaknesses to collect Weakness Data.",
+        "th": "เมื่อสมาชิกทีมที่ถูกจัดไว้มีบทบาทแตกต่างจากตนเอง 2 คนขึ้นไป ตนเองจะได้รับเอฟเฟกต์วิเคราะห์ – โหมดทำลายล้าง และมอบเอฟเฟกต์วิเคราะห์ – แชร์ข้อมูลทำลายล้างให้กับสมาชิกทีมธาตุสายฟ้ายกเว้นตนเอง / เมื่อใช้การโจมตีที่กำหนด จะวิเคราะห์ข้อมูลจุดอ่อนของศัตรูและรวบรวมข้อมูลจุดอ่อน"
+      },
+      "effects": [],
+      "values": [
+        {
+          "label": {
+            "en": "Max Weakness Data Stacks",
+            "th": "จำนวนข้อมูลจุดอ่อนทับซ้อนสูงสุด"
+          },
+          "unit": "times",
+          "scaling": [
+            4,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": {
+            "en": "Weakness Data Collected upon Landing Basic Attack's 4th Hit",
+            "th": "เมื่อใช้โจมตีพื้นฐานขั้น 4 จะรวบรวมข้อมูลจุดอ่อน"
+          },
+          "unit": "times",
+          "scaling": [
+            1,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": {
+            "en": "Weakness Data Collected upon Using Special Skill",
+            "th": "เมื่อใช้สกิลพิเศษ จะรวบรวมข้อมูลจุดอ่อน"
+          },
+          "unit": "times",
+          "scaling": [
+            2,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": {
+            "en": "Weakness Data Collected upon Using Switch Skill",
+            "th": "เมื่อใช้สกิลสับเปลี่ยน จะรวบรวมข้อมูลจุดอ่อน"
+          },
+          "unit": "times",
+          "scaling": [
+            1,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": {
+            "en": "Weakness Data Collected by Using Air Counter",
+            "th": "เมื่อใช้โจมตีฉับพลัน จะรวบรวมข้อมูลจุดอ่อน"
+          },
+          "unit": "times",
+          "scaling": [
+            1,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": {
+            "en": "Weakness Data Collected upon Using Ultimate Skill",
+            "th": "เมื่อใช้สกิลอัลติเมต จะรวบรวมข้อมูลจุดอ่อน"
+          },
+          "unit": "times",
+          "scaling": [
+            4,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": {
+            "en": "Weakness Data Collected upon Using Evasion Counter",
+            "th": "เมื่อหลบหลีกโต้กลับโดนศัตรู จะรวบรวมข้อมูลจุดอ่อน"
+          },
+          "unit": "times",
+          "scaling": [
+            1,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    "elemental": {
+      "name": {
+        "en": "Enhanced Combat Protocol",
+        "th": "เสริมพลังโพรโทคอลต่อสู้"
+      },
+      "desc": {
+        "en": "Using a Switch Skill increases Lightning DMG by 27.7%. (Duration: 12s) / Using a Tag-out Skill reduces DMG taken by Lightning teammates by 23%. (Duration: 20s)",
+        "th": "เมื่อใช้สกิลสับเปลี่ยน จะเพิ่มดาเมจธาตุสายฟ้า 27.7% (เวลาแสดงผล 12 วินาที) / เมื่อใช้สกิลล่าถอย จะลดดาเมจที่ได้รับของสมาชิกทีมธาตุสายฟ้า 23% (เวลาแสดงผล 20 วินาที)"
+      },
+      "effects": [
+        {
+          "kind": "buff",
+          "stat": "dmgDealt",
+          "damageType": "lightning",
+          "value": 27.7,
+          "unit": "percent",
+          "target": "self",
+          "trigger": "onSwitch",
+          "durationSec": 12
+        }
+      ],
+      "values": []
+    },
+    "ultimate": {
+      "name": {
+        "en": "Void Data Mining",
+        "th": "วอยด์ ดาต้าไมน์นิง"
+      },
+      "desc": {
+        "en": "Rue infiltrates the Void, crossing its boundaries to deal Lightning DMG and inflict Lightning Affliction. She then escapes the Void, triggering an additional explosion that deals Lightning DMG. Using this skill collects Weakness Data.",
+        "th": "แทรกซึมเข้าสู่ความว่างเปล่า ข้ามผ่านพรมแดนไปมา สร้างดาเมจธาตุสายฟ้า และมอบเอฟเฟกต์อ่อนแอต่อสายฟ้า จากนั้นจะหลบหนีออกจากความว่างเปล่า ทำให้เกิดระเบิดเพิ่มเติม สร้างดาเมจธาตุสายฟ้า เมื่อใช้สกิล จะรวบรวมข้อมูลจุดอ่อน"
+      },
+      "damageType": "lightning",
+      "effects": [],
+      "values": [
+        {
+          "label": {
+            "en": "DMG",
+            "th": "ดาเมจ"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            421.9,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 1
+        },
+        {
+          "label": {
+            "en": "Bonus Explosion DMG",
+            "th": "ดาเมจระเบิดเพิ่มเติม"
+          },
+          "unit": "percent",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            227.2,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 1
+        },
+        {
+          "label": {
+            "en": "Lightning Affliction Duration",
+            "th": "เวลาแสดงผลเอฟเฟกต์อ่อนแอต่อสายฟ้า"
+          },
+          "unit": "seconds",
+          "scaling": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            5,
+            null,
+            null,
+            null,
+            null
+          ],
+          "line": 1
+        }
+      ]
+    }
+  },
+  "statuses": [
+    {
+      "name": {
+        "en": "Weakness Activation – Spread",
+        "th": "เปิดใช้งานจุดอ่อน – แพร่กระจาย"
+      },
+      "desc": {
+        "en": "Lightning RES decreases by 2.1%. (Max Stacks: 4, New stacks reset the duration)",
+        "th": "ลดต้านทานธาตุสายฟ้า 2.1% (ทับซ้อนสูงสุด 4, เมื่อทับซ้อน เวลาแสดงผลจะถูกรีเฟรช)"
+      },
+      "effects": []
+    },
+    {
+      "name": {
+        "en": "Hacking Data",
+        "th": "ข้อมูลแฮก"
+      },
+      "desc": {
+        "en": "Lightning DMG increases by 18.25%, and Crit DMG increases by 0.38% for every 1% of Rue's Crit Rate.",
+        "th": "เพิ่มดาเมจธาตุสายฟ้า 18.25% และเพิ่มดาเมจคริติคอล 0.38% ต่ออัตราคริติคอลของลูทุก 1%"
+      },
+      "effects": []
+    },
+    {
+      "name": {
+        "en": "Firewall Protocol",
+        "th": "โพรโทคอลไฟร์วอลล์"
+      },
+      "desc": {
+        "en": "Blocks 2,800 DMG and prevents being staggered by enemy attacks.",
+        "th": "ป้องกันดาเมจ 2,800 และจะไม่เสียหลักจากการโจมตีของศัตรู"
+      },
+      "effects": []
+    },
+    {
+      "name": {
+        "en": "Lightning Affliction",
+        "th": "เอฟเฟกต์อ่อนแอต่อสายฟ้า"
+      },
+      "desc": {
+        "en": "Afflicted targets take Lightning DMG over time, and Lightning RES decreases by 15%.",
+        "th": "ได้รับดาเมจต่อเนื่องธาตุสายฟ้าและลดพลังต้านทานธาตุสายฟ้า 15%"
+      },
+      "effects": []
+    },
+    {
+      "name": {
+        "en": "Analysis – Annihilation Mode",
+        "th": "วิเคราะห์ – โหมดทำลายล้าง"
+      },
+      "desc": {
+        "en": "Basic Attack, Special Skill, and Ultimate Skill DMG increase by 200%. Grants Analysis – Annihilation Data Share to Lightning teammates other than Rue.",
+        "th": "เพิ่มดาเมจโจมตีพื้นฐาน, สกิลพิเศษ, สกิลอัลติเมต 200% และมอบเอฟเฟกต์วิเคราะห์ – แชร์ข้อมูลทำลายล้างให้กับสมาชิกทีมธาตุสายฟ้ายกเว้นตนเอง"
+      },
+      "effects": []
+    },
+    {
+      "name": {
+        "en": "Analysis – Annihilation Data Share",
+        "th": "วิเคราะห์ – แชร์ข้อมูลทำลายล้าง"
+      },
+      "desc": {
+        "en": "Basic Attack, Special Skill, and Ultimate Skill DMG increases by 32.5%.",
+        "th": "เพิ่มดาเมจโจมตีพื้นฐาน, สกิลพิเศษ, สกิลอัลติเมต 32.5%"
+      },
+      "effects": []
+    },
+    {
+      "name": {
+        "en": "Weakness Activation",
+        "th": "เปิดใช้งานจุดอ่อน"
+      },
+      "desc": {
+        "en": "Lightning RES decreases by 5%.",
+        "th": "ลดพลังต้านทานธาตุสายฟ้า 5%"
+      },
+      "effects": []
+    }
+  ],
+  "images": {
+    "portrait": "rue-portrait.webp"
+  },
+  "source": {
+    "verifiedAt": "2026-12-03",
+    "gameVersion": "unknown",
+    "by": "in-game",
+    "readIn": [
+      "en",
+      "th"
+    ],
+    "note": "**ตัวละครใหม่ Rue** อ่านจากจอ **Character Preview ภาษาอังกฤษ** 2026-12-03 (Info · Detailed Stats · Basic Attack Data Scraping Lv.12 สองจอเลื่อนลง) | Support (= ซัพพอร์ตเตอร์) · Lightning · Melee · เลเวล 60 | **5 ดาว (ผู้เล่นบอก 2026-12-03)** — ดาวบนจอ Info ขึ้นสี่ดวงแต่ไม่ใช่ความหายาก · ตรงแบบตัว 5 ดาว (Jiwon / Narae) | ค่าพลังห้าค่าหลัก (Crit 5%/50% เป็นค่าฐาน): ATK 1,908 · DEF 656 · HP 10,243 | Detailed Stats: Support DMG Boost 12.18% · Support 1,078 · Elemental Weakness 125% · Ultimate Gauge Charge 100% · Max Stamina 100 | คำแนะนำตัวละครเป็นคำบรรยาย ไม่เก็บ | รูป portrait ตัดจากจอ Info 380x380 (x735–1115, y130–510) ขยายเป็น 400x400 | โจมตีพื้นฐาน 12 แถวตรงจอ · ห้าย่อหน้า (Data Overflow: ... ต่อกับหัวข้อ) · line: 1st–4th = ย่อหน้า 1 · 5th Hit + Weakness Activation Duration = ย่อหน้า 3 · Enhanced 1st–3rd = ย่อหน้า 4 · Charge/Air/Evasion ไม่ใส่ | ปุ่ม Effects ของโจมตีพื้นฐานยังไม่ได้เปิด → ไม่มีสถานะ Weakness Data / Data Overflow / Weakness Activation (ข้อความอธิบายอยู่ในคำอธิบายสกิล) | **ยังขาด:** สกิลสับเปลี่ยน พิเศษ อัลติเมต แพสซีฟ การชี้นำ (เห็นแค่ชื่อ Guidance of Lightning Lv.12 และ Passive Trait Lv.1 บนวงสกิล) · จอไทย · ตัวคำนวณ/Tier list จะข้ามจนกว่าสกิลครบ | **2026-12-03 ปลุกพลัง 1–5** (จอ Character Preview อังกฤษ · ขั้นล็อกหมด) Scathing Critic · No Wasting Resources · Classified Data Secured · New Body, New Life · A Choice for Myself — **ขั้น 6 ยังไม่เห็น** | effect ที่ใส่: A1 Crit +15% ตัวเอง + ATK +20% 20 วิ ให้ทีมสายฟ้า · A2 ดาเมจสายฟ้า +7% ต่อชั้น (สูงสุด 4) ให้เพื่อนสายฟ้า + ดาเมจสายฟ้าตัวเอง +25% 3 วิ · A3/A5 skillLevelBonus +2 · A5 โจมตีพื้นฐาน +6% | **ยังเป็นข้อความ:** Weakness Data ซ้อนเพิ่ม · Firewall Protocol · สกิลสนับสนุน 600% ATK · ฮีล · Weakness Activation – Spread ลด DEF/RES (A4) · Enhanced 1–3 +16% (A4) · ค่า Skill DMG Boost ของแพสซีฟ Analysis – Annihilation Data Share 40/45/55% (ยังไม่เห็นค่าฐาน) · ชื่อสถานะ Firewall Protocol / Weakness Activation – Spread ยังไม่เห็นป๊อปอัป | **2026-12-03 รอบสอง (อังกฤษ)** สกิลสับเปลี่ยน Start Hacking (**เห็นแค่ย่อหน้าท้ายของคำอธิบาย** + ตารางแปดแถว + ป๊อปอัป) · สกิลพิเศษ Short Circuit (ครบ + ตารางห้าแถว + ป๊อปอัป) · ปลุกพลัง 6 Limiter Release · สถานะ Weakness Activation – Spread / Hacking Data / Firewall Protocol (ค่า 2,800 จากป๊อปอัปสกิลพิเศษ · ป๊อปอัปสับเปลี่ยนเขียน \"a certain amount\") / Lightning Affliction | คำอธิบายสับเปลี่ยนส่วนต้นยังไม่เห็น (จอเลื่อนอยู่) · A6 ใส่ effect แค่ Crit DMG +18.6% ให้ทีมสายฟ้า · DMG vs Boss +5.6% และ Enhanced +80% ยังเป็นข้อความ | **ยังขาด:** อัลติเมต แพสซีฟ การชี้นำ · Weakness Activation / Overcharge / Data Overflow (ป๊อปอัป) · จอไทย | **2026-12-03 รอบสาม (อังกฤษ)** แพสซีฟ Analysis Protocol (เจ็ดแถว · Lv.1) + ป๊อปอัป Annihilation Mode / Data Share · การชี้นำ Enhanced Combat Protocol (Lv.12 · ดาเมจสายฟ้า +27.7% 12 วิ เมื่อใช้สับเปลี่ยน → ตัวเอง ไม่ระบุเป้าหมาย · ลดดาเมจที่ได้รับของทีมสายฟ้า 23% เก็บเป็นข้อความ) · ป๊อปอัป Weakness Activation (ลด Lightning RES 5%) | **ไม่ใส่ effect ของแพสซีฟ:** Annihilation Mode (ดาเมจโจมตีพื้นฐาน/พิเศษ/อัลติเมต +200%) และ Data Share (+32.5% ให้เพื่อนสายฟ้า) ทำงานเมื่อทีมมีเพื่อน 2 คนที่บทบาทต่างจาก Rue — ตัวคำนวณยังเช็กเงื่อนไขนี้ไม่ได้ จึงเก็บเป็นข้อความในสถานะ ไม่นับ (ตัวเลข 200% ใหญ่มาก ไม่อยากนับผิด) | **ยังขาด:** Overcharge / Data Overflow (ป๊อปอัป) · จอไทย | **2026-12-03 รอบสี่ (อังกฤษ)** อัลติเมต Void Data Mining (421.9% + ระเบิดเพิ่ม 227.2% + Lightning Affliction 5 วิ) · คำอธิบายสกิลสับเปลี่ยนครบสี่ย่อหน้า · **ครบทั้งหกช่องสกิลและหกขั้นปลุกพลัง (ภาษาอังกฤษ)** · แถว Bonus Explosion DMG นับเป็นดาเมจของรอบ (ระเบิดจริงตอนออกจาก Void) | **2026-12-04 จอไทยรอบแรก** ชื่อ ลู · บทบาท ซัพพอร์ตเตอร์ · สายฟ้า \"ระยะใกล้\" (ตรงกับ Melee ของจออังกฤษ — ข้อความบนจอมีไม้โท ใกล้) · ค่าพลังห้าค่ากับค่าพลังรายละเอียดตรงจออังกฤษทุกค่า (ATK 1,908 · DEF 656 · HP 10,243 · 12.18% · 1,078 · 125%) · โจมตีพื้นฐาน ดาต้า สแครปปิง (ห้าท่อน · ตารางสิบสองแถวตรงทุกค่า) · Air Counter = ดาเมจโจมตีฉับพลัน · Charge Attack = ดาเมจโจมตีพุ่งใส่ · Weakness Data = ข้อมูลจุดอ่อน · Data Overflow = ข้อมูลโอเวอร์โฟลว์ · Weakness Activation = เอฟเฟกต์เปิดใช้งานจุดอ่อน |  | **2026-12-04 จอไทยรอบสอง** การชี้นำ เสริมพลังโพรโทคอลต่อสู้ (Lv.12) · อัลติเมต วอยด์ ดาต้าไมน์นิง (ตารางสามแถวตรง) · แพสซีฟ โพรโทคอลวิเคราะห์ (**เห็นตารางแค่ 5 จาก 7 แถว** อีกสองแถวคืออัลติเมตกับหลบหลีกโต้กลับ จอเลื่อนไม่ถึง จึงยังไม่มีชื่อแถวไทย) · ป๊อปอัป เปิดใช้งานจุดอ่อน / เอฟเฟกต์อ่อนแอต่อสายฟ้า · ชื่อสถานะ วิเคราะห์ – โหมดทำลายล้าง / แชร์ข้อมูลทำลายล้าง (เห็นเฉพาะชื่อในแพสซีฟ ยังไม่เห็นคำอธิบายไทย) · Tag-out Skill = สกิลล่าถอย · **ยังขาดไทย:** สกิลสับเปลี่ยน สกิลพิเศษ ปลุกพลัง 1–6 สถานะ Hacking Data / Firewall Protocol / Weakness Activation – Spread / Annihilation (คำอธิบาย) ·  | **2026-12-04 จอไทยรอบสาม** แพสซีฟแถวที่ 6–7 + ป๊อปอัป วิเคราะห์ – โหมดทำลายล้าง / แชร์ข้อมูลทำลายล้าง (ตารางแพสซีฟไทยครบ 7 แถว) · สกิลพิเศษ ชอร์ตเซอร์กิต (ครบ + ตารางห้าแถว) + ป๊อปอัป โพรโทคอลไฟร์วอลล์ (จอเขียน \"ดาเมจ2,800\" ไม่เว้นวรรค ใส่เป็น \"ดาเมจ 2,800\") · สกิลสับเปลี่ยน เริ่มแฮก — **คำอธิบายไทยเห็นแค่สามย่อหน้าแรก ย่อหน้าสามถูกตัดกลางประโยค** ส่วนอังกฤษมีสี่ย่อหน้า จึงยังไม่ใส่คำอธิบายไทย (กฎจำนวนท่อนเท่ากัน) ใส่เฉพาะชื่อ · ชื่อสถานะ เปิดใช้งานจุดอ่อน – แพร่กระจาย เห็นในย่อหน้าสับเปลี่ยน | **ยังขาดไทย:** คำอธิบายและตารางสกิลสับเปลี่ยน ปลุกพลัง 1–6 สถานะ Hacking Data / Weakness Activation – Spread | **2026-12-04 จอไทยรอบสี่** ปลุกพลัง 4–6 (ร่างใหม่ ชีวิตใหม่ · ทางเลือกเพื่อตัวฉันเอง · ปลดลิมิต) จำนวนท่อนตรงอังกฤษ · ป๊อปอัป เปิดใช้งานจุดอ่อน – แพร่กระจาย · เอฟเฟกต์โอเวอร์ชาร์จ = Overcharge · \"DMG Boost Against Boss Enemies\" = \"ดาเมจมอนสเตอร์บอส\" · **ตัวเลขตรงจออังกฤษทุกค่า** | **ยังขาดไทย:** ปลุกพลัง 1–3 · สกิลสับเปลี่ยน (คำอธิบาย+ตาราง) · Hacking Data · ป๊อปอัป Overcharge / Data Overflow | **2026-12-04 จอไทยรอบห้า** สกิลสับเปลี่ยน เริ่มแฮก ครบสี่ย่อหน้า + ตารางแปดแถวตรงทุกค่า (ต่อจอที่เลื่อนลงสามช่วง) · ป๊อปอัป ข้อมูลแฮก · ป๊อปอัปโพรโทคอลไฟร์วอลล์จากสกิลสับเปลี่ยนเขียน \"ป้องกันดาเมจตามค่าที่กำหนด\" (ไม่ใช่ 2,800 ที่ป๊อปอัปสกิลพิเศษ) · Tag-out Skill DMG = ดาเมจสกิลล่าถอย · **ยังขาดไทย:** ปลุกพลัง 1–3 · ป๊อปอัป Overcharge / Data Overflow | **2026-12-04 จอไทยรอบหก** ปลุกพลัง 1–3 (นักวิจารณ์ปากจัด · ห้ามสิ้นเปลืองทรัพยากร · รวบรวมข้อมูลลับ) จำนวนท่อนตรงอังกฤษ ตัวเลขตรงทุกค่า → **ปลุกพลังไทยครบหกขั้น** · ป๊อปอัปโพรโทคอลไฟร์วอลล์ของปลุก 1 เขียน \"ป้องกันดาเมจ600\" (ไม่เว้นวรรค) — ค่า 600 ต่างจาก 2,800 ของสกิลพิเศษ เป็นค่าตอนมอบให้เพื่อนผ่านปลุก 1 · เอฟเฟกต์ในปลุก 1/2 ที่ใส่ไว้ตรงจอไทย | **ยังขาดไทย:** ป๊อปอัป Overcharge / Data Overflow | **2026-12-04 ผู้เล่นบอก: Overcharge / Data Overflow ไม่มีป๊อปอัปแยก** (ป๊อปอัปที่มีทั้งหมดส่งมาครบแล้ว) — คำอธิบายอยู่ในข้อความสกิลเอง ไม่ใส่เป็น status · **Rue ครบทั้งไทยและอังกฤษทุกช่อง ไม่เหลือจอที่ต้องรอ**"
+  },
+  "rarity": 5
+}

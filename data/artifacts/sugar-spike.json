@@ -1,0 +1,68 @@
+{
+  "id": "sugar-spike",
+  "name": {
+    "th": "น้ำตาลในเลือดพุ่งกระฉูด",
+    "en": "Sugar Spike"
+  },
+  "stars": 4,
+  "role": "destroyer",
+  "level": 60,
+  "stats": [
+    {
+      "stat": "atk",
+      "value": 663,
+      "unit": "flat"
+    },
+    {
+      "stat": "atk",
+      "value": 20.25,
+      "unit": "percent"
+    }
+  ],
+  "fusion": [
+    {
+      "artifactLevel": 60,
+      "level": 5,
+      "name": {
+        "th": "ฤทธิ์แห่งนิทราหวานชื่น V",
+        "en": "Bringer of Sweet Dreams V"
+      },
+      "desc": {
+        "th": "เมื่อตัวละคร [เดสทรอยเยอร์] ติดตั้ง จะได้รับเอฟเฟกต์ดังต่อไปนี้ / เมื่อไม่ได้ควบคุมตัวละครที่ติดตั้ง จะเพิ่มพลังโจมตี 4% ทุก 1 วินาที (เวลาแสดงผล 1.1 วินาที) / เมื่อตัวละครติดตั้งได้รับเอฟเฟกต์เพิ่มดาเมจหมดฤทธิ์ จะเพิ่มพลังโจมตี 4% (ทับซ้อนสูงสุด 3, เวลาแสดงผล 5 วินาที, เมื่อทับซ้อน เวลาแสดงผลจะถูกรีเฟรช) / รวมขั้น 5 : ได้รับเอฟเฟกต์เพิ่มพลังโจมตี 0.06% ต่อเดสทรอยเยอร์ 10 หน่วย (สูงสุด 5%)",
+        "en": "When equipped by a [Destroyer] character, grants the following effect. / When the equipping character is not being controlled, their ATK increases by 4% every 1s. (Duration: 1.1s) / When the equipping character gains a Neutralization DMG Boost, their ATK increases by 4%. (Max Stacks: 3, Duration: 5s, New stacks reset the duration) / Fusion Level 5: Gains 0.06% ATK Boost for every 10 points of Destroyer proficiency. (Max: 5%)"
+      },
+      "effects": [
+        {
+          "kind": "buff",
+          "target": "self",
+          "trigger": "passive",
+          "stat": "atk",
+          "value": 4,
+          "unit": "percent",
+          "durationSec": 5,
+          "maxStacks": 3,
+          "condition": {
+            "requiresStatBuff": "neutralizationDmg",
+            "note": {
+              "th": "เมื่อได้รับเอฟเฟกต์เพิ่มดาเมจหมดฤทธิ์ · ต่อ 1 ชั้น ทับซ้อนสูงสุด 3",
+              "en": "upon gaining a Neutralization DMG Boost · per stack, max 3, new stacks reset the duration"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "images": {
+    "icon": "sugar-spike-icon.webp"
+  },
+  "source": {
+    "verifiedAt": "2026-12-05",
+    "gameVersion": "unknown",
+    "by": "in-game",
+    "readIn": [
+      "th",
+      "en"
+    ],
+    "note": "**อาร์ติแฟกต์ใหม่ 4 ดาว** จอพรีวิวอาร์ติแฟกต์ไทย 2026-12-05 สามจอ (Lv.01 · Lv.60 ส่วนต้น/ท้าย) | เดสทรอยเยอร์ · Lv.60 ATK 663 · ATK 20.25% | **ชื่อบนจอเหมือนปลุกพลังขั้น 2 ของเอลลี่ (น้ำตาลในเลือดพุ่งกระฉูด) แต่เป็นคนละอย่าง** · **effect:** ATK +4% ต่อชั้น สูงสุด 3 เมื่อได้เอฟเฟกต์เพิ่มดาเมจหมดฤทธิ์ (requiresStatBuff neutralizationDmg · ตัวคำนวณนับชั้นเดียว) | **ยังเป็นข้อความ:** ATK +4% ทุก 1 วินาทีขณะไม่ได้ควบคุม (เวลาแสดงผล 1.1 วินาที จึงซ้อนต่อเนื่องแค่ตอนอยู่นอกสนาม ตัวคำนวณไม่มีสถานะนอกสนาม) | **4 ดาวเก็บ Fusion 5 อย่างเดียว** ตามกติกา ไม่ไล่จอ Lv.01 (จอ Lv.01 ส่งมาแล้ว ค่าตรงสัดส่วน) · ค่าสเตตัสแถวที่สองบนจอเขียนว่า \"พลังโจมตี\" ทั้งสองแถว — แถวแรกค่าคงที่ แถวสองเป็น % จึงเก็บเป็น atk percent · คำพูดตัวเอียงเป็นคำบรรยาย ไม่เก็บ · ไทยอย่างเดียว · id sugar-spike ตรงกับชื่อบนจออังกฤษ (ยืนยัน 2026-12-05) · ไอคอนตัดจากจอ Lv.60 128x128 · รวมขั้น 5 (ATK 0.06% ต่อ 10 หน่วย สูงสุด 5%) เก็บเป็นข้อความ | **2026-12-05 จออังกฤษ** ชื่อ Sugar Spike · ฟิวชัน Bringer of Sweet Dreams V (เห็นทั้งหมดสามจอ) · ตัวเลขตรงไทยทุกค่า (ATK 4% ทุก 1 วิ นาน 1.1 วิ · ATK 4% ต่อชั้น สูงสุด 3 นาน 5 วิ · ATK 663 · ATK 20.25% — ยืนยันสองแถวเป็น ATK ทั้งคู่) · คำพูดตัวเอียง \"If nobody uncovers your lie…\" – Alford Madeline พ่อของเอลลี่ เป็นคำบรรยาย ไม่เก็บ"
+  }
+}

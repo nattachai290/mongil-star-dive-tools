@@ -44,6 +44,24 @@ export type TierEntry = {
 
 const groupOf = (c: Character): TierGroup => (c.role === "supporter" ? "support" : "dps");
 
+/**
+ * ตัวที่ยังคิดคะแนนไม่ได้ไม่เข้าอันดับ: สกิลไม่ครบสี่ช่องของรอบ (ตีปกติ สับเปลี่ยน พิเศษ อัลติเมต)
+ * หรือสายดาเมจที่ตัวคำนวณหาแถวดาเมจได้ไม่ครบสี่ท่า (ตัวคำนวณเลือกแถวจากชื่อแถวภาษาอังกฤษ
+ * ตัวที่มีแต่ชื่อไทยหรือเห็นจอมาแค่บางท่อนจึงได้คะแนนต่ำกว่าจริงหรือ 0)
+ * คะแนนต่ำเทียมจะไปอยู่ tier ท้ายและลากเปอร์เซ็นไทล์ของทุกตัวเพี้ยนตามไปด้วย (M.A.D. 2026-11-29 เจอทั้งสองแบบ)
+ * ครบเมื่อไหร่ค่อยเข้าเอง
+ */
+const FOUR_SKILLS = ["basic", "switch", "special", "ultimate"] as const;
+let rankedCache: Character[] | undefined;
+export function rankedCharacters(): Character[] {
+  rankedCache ??= CHARACTERS.filter(
+    (c) =>
+      FOUR_SKILLS.every((k) => c.skills?.[k]) &&
+      (groupOf(c) === "support" || teamDamage(loadout([[c.id, 0]])).members[0].skills.length === FOUR_SKILLS.length),
+  );
+  return rankedCache;
+}
+
 function loadout(members: [string, number][]) {
   return buildLoadout.parse({
     awaken: 0,
@@ -56,8 +74,16 @@ function loadout(members: [string, number][]) {
   });
 }
 
-/** ข้อมูลสกิลไม่ครบ: แถวในสกิลที่ใช้ในรอบ ไม่มีค่าที่เลเวล 12 ขึ้นไป */
+/**
+ * ตัวที่คะแนนต่ำกว่าจริงเพราะกลไกหลักตัวคำนวณยังไม่นับ — ได้ดาวกำกับบนหน้า Tier list
+ * mad (M.A.D.): ดาเมจต่อเนื่อง Ignition 160% ATK และระเบิดเป็ดของสกิลสนับสนุน (ตัวคำนวณนับแค่การตีตรง ~ 21,000 ต่อรอบ)
+ * เอาออกจากรายการนี้เมื่อตัวคำนวณรองรับแล้ว
+ */
+const UNDERSTATED = new Set(["mad", "mabel"]);
+
+/** ข้อมูลสกิลไม่ครบ: แถวในสกิลที่ใช้ในรอบ ไม่มีค่าที่เลเวล 12 ขึ้นไป หรือกลไกหลักยังไม่ถูกนับ */
 function isIncomplete(c: Character): boolean {
+  if (UNDERSTATED.has(c.id)) return true;
   return (["basic", "switch", "special", "ultimate"] as const).some((k) =>
     (c.skills?.[k]?.values ?? []).some((r) => r.unit === "percent" && !r.scaling.slice(11).some((v) => v !== null && v !== undefined)),
   );
@@ -65,9 +91,9 @@ function isIncomplete(c: Character): boolean {
 
 function scores(): Map<string, number[]> {
   const out = new Map<string, number[]>();
-  const dps = CHARACTERS.filter((c) => groupOf(c) === "dps");
+  const dps = rankedCharacters().filter((c) => groupOf(c) === "dps");
   const solo = new Map(dps.map((d) => [d.id, teamDamage(loadout([[d.id, 0]])).total]));
-  for (const c of CHARACTERS) {
+  for (const c of rankedCharacters()) {
     if (groupOf(c) === "dps") {
       out.set(c.id, STAGES.map((a) => teamDamage(loadout([[c.id, a]])).total));
       continue;
@@ -92,7 +118,7 @@ export function tierList(): TierEntry[] {
   const sc = scores();
   const entries: TierEntry[] = [];
   for (const group of ["dps", "support"] as const) {
-    const chars = CHARACTERS.filter((c) => groupOf(c) === group);
+    const chars = rankedCharacters().filter((c) => groupOf(c) === group);
     const all = chars.flatMap((c) => sc.get(c.id) ?? []).sort((a, b) => b - a);
     const tierOf = (v: number): Tier => {
       // ลำดับของคะแนนนี้ในกลุ่ม (คะแนนเท่ากันได้ลำดับเดียวกัน)
